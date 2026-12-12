@@ -1,32 +1,32 @@
 {
-  "generated": "11 Dec 2026",
-  "generated_ts": "2026-12-11_0444",
+  "generated": "12 Dec 2026",
+  "generated_ts": "2026-12-12_0427",
   "engine_version": "2.0",
-  "total_opportunities": 7,
+  "total_opportunities": 19,
   "opportunities": [
     {
-      "ticker": "AAREYDRUGS",
+      "ticker": "SGRL",
       "rank": 1,
-      "score": 43,
+      "score": 60,
       "signals": [
         "52W_BREAKOUT",
         "HIGH_VOLUME",
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "high_52w": 118.6,
-        "pct_from_52w_high": 1.17,
-        "volume_ratio": 3.4,
-        "price": 117.21,
-        "pct_change_1d": 4.89,
+        "high_52w": 750.0,
+        "pct_from_52w_high": 0.65,
+        "volume_ratio": 8.01,
+        "price": 745.15,
+        "pct_change_1d": 5.24,
         "above_sma10": true
       },
       "fundamental": {
-        "name": "Aarey Drugs and Pharmaceuticals Ltd",
+        "name": "Shree Ganesh Remedies Ltd",
         "sector": "Others",
         "ind": "Pharmaceuticals",
-        "mcap_cr": 258.3,
-        "pe": 64.2,
+        "mcap_cr": 660.7,
+        "pe": 28.7,
         "eps": null,
         "52h": null,
         "52l": null,
@@ -35,27 +35,87 @@
       }
     },
     {
-      "ticker": "ARABIAN",
+      "ticker": "CRAFTSMAN",
       "rank": 2,
-      "score": 39,
+      "score": 50,
+      "signals": [
+        "52W_BREAKOUT",
+        "HIGH_VOLUME",
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "high_52w": 12856.0,
+        "pct_from_52w_high": 0.91,
+        "volume_ratio": 4.55,
+        "price": 12739.0,
+        "pct_change_1d": 1.47,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Craftsman Automation Ltd",
+        "sector": "Others",
+        "ind": "Industrial Machinery",
+        "mcap_cr": 18340.2,
+        "pe": 94.3,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "BI",
+      "rank": 3,
+      "score": 46,
+      "signals": [
+        "52W_BREAKOUT",
+        "HIGH_VOLUME",
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "high_52w": 120.62,
+        "pct_from_52w_high": 0.0,
+        "volume_ratio": 3.92,
+        "price": 120.62,
+        "pct_change_1d": 5.0,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Bilcare Ltd",
+        "sector": "Others",
+        "ind": "Packaging",
+        "mcap_cr": 145.7,
+        "pe": -5.1,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "EASTSILK",
+      "rank": 4,
+      "score": 40,
       "signals": [
         "52W_BREAKOUT",
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "high_52w": 138.15,
-        "pct_from_52w_high": 0.0,
-        "volume_ratio": 2.79,
-        "price": 138.15,
-        "pct_change_1d": 4.98,
+        "high_52w": 116.06,
+        "pct_from_52w_high": 0.28,
+        "volume_ratio": 2.88,
+        "price": 115.74,
+        "pct_change_1d": 4.97,
         "above_sma10": true
       },
       "fundamental": {
-        "name": "Arabian Petroleum Ltd",
+        "name": "Eastern Silk Industries Ltd",
         "sector": "Others",
-        "ind": "Commodity Chemicals",
-        "mcap_cr": 76.0,
-        "pe": 8.4,
+        "ind": "Textiles",
+        "mcap_cr": 29.6,
+        "pe": 7.5,
         "eps": null,
         "52h": null,
         "52l": null,
@@ -65,16 +125,19 @@
     },
     {
       "ticker": "SGLRES",
-      "rank": 3,
-      "score": 30,
+      "rank": 5,
+      "score": 39,
       "signals": [
-        "52W_BREAKOUT"
+        "52W_BREAKOUT",
+        "VOLUME_SPIKE"
       ],
       "indicators": {
-        "high_52w": 3.79,
+        "high_52w": 3.49,
         "pct_from_52w_high": 0.0,
-        "volume_ratio": 2.49,
-        "price": 3.79
+        "volume_ratio": 2.79,
+        "price": 3.49,
+        "pct_change_1d": 9.75,
+        "above_sma10": true
       },
       "fundamental": {
         "name": "SGL Resources Ltd",
@@ -90,14 +153,145 @@
       }
     },
     {
+      "ticker": "ARABIAN",
+      "rank": 6,
+      "score": 30,
+      "signals": [
+        "52W_BREAKOUT"
+      ],
+      "indicators": {
+        "high_52w": 145.05,
+        "pct_from_52w_high": 0.0,
+        "volume_ratio": 2.26,
+        "price": 145.05
+      },
+      "fundamental": {
+        "name": "Arabian Petroleum Ltd",
+        "sector": "Others",
+        "ind": "Commodity Chemicals",
+        "mcap_cr": 76.0,
+        "pe": 8.4,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "ELIQUID",
+      "rank": 7,
+      "score": 30,
+      "signals": [
+        "52W_BREAKOUT"
+      ],
+      "indicators": {
+        "high_52w": 1064.65,
+        "pct_from_52w_high": 0.31,
+        "volume_ratio": 2.27,
+        "price": 1061.4
+      },
+      "fundamental": {
+        "name": "Edelweiss Nifty 1D Rate Liquid ETF - Growth",
+        "sector": "Others",
+        "ind": "Debt",
+        "mcap_cr": 15.4,
+        "pe": null,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "EQUAL50",
+      "rank": 8,
+      "score": 30,
+      "signals": [
+        "52W_BREAKOUT",
+        "HIGH_VOLUME"
+      ],
+      "indicators": {
+        "high_52w": 349.62,
+        "pct_from_52w_high": 1.28,
+        "volume_ratio": 11.22,
+        "price": 345.13
+      },
+      "fundamental": {
+        "name": "Mirae Asset Nifty50 Equal Weight ETF",
+        "sector": "Others",
+        "ind": "Equity",
+        "mcap_cr": 6.6,
+        "pe": null,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "QUINTEGRA",
+      "rank": 9,
+      "score": 27,
+      "signals": [
+        "52W_BREAKOUT"
+      ],
+      "indicators": {
+        "high_52w": 5.32,
+        "pct_from_52w_high": 0.0,
+        "volume_ratio": 1.82,
+        "price": 5.32
+      },
+      "fundamental": {
+        "name": "Quintegra Solutions Ltd",
+        "sector": "Others",
+        "ind": "Software Services",
+        "mcap_cr": 3.8,
+        "pe": -47.6,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "KAPSTON",
+      "rank": 10,
+      "score": 26,
+      "signals": [
+        "52W_BREAKOUT"
+      ],
+      "indicators": {
+        "high_52w": 152.2,
+        "pct_from_52w_high": 0.03,
+        "volume_ratio": 1.67,
+        "price": 152.15
+      },
+      "fundamental": {
+        "name": "Kapston Services Ltd",
+        "sector": "Others",
+        "ind": "Business Support Services",
+        "mcap_cr": 1045.5,
+        "pe": 58.6,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
       "ticker": "ABANSENT",
-      "rank": 4,
+      "rank": 11,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 7.59,
+        "volume_ratio": 10.27,
         "price": 27.82,
         "pct_change_1d": 2.17,
         "above_sma10": true
@@ -116,24 +310,128 @@
       }
     },
     {
-      "ticker": "ABMKNO",
-      "rank": 5,
+      "ticker": "CHEMCRUX",
+      "rank": 12,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 7.73,
-        "price": 170.59,
-        "pct_change_1d": 19.87,
+        "volume_ratio": 10.05,
+        "price": 76.32,
+        "pct_change_1d": 1.83,
         "above_sma10": true
       },
       "fundamental": {
-        "name": "ABM Knowledgeware Ltd",
+        "name": "Chemcrux Enterprises Ltd",
         "sector": "Others",
-        "ind": "Software Services",
-        "mcap_cr": 481.4,
-        "pe": 33.5,
+        "ind": "Commodity Chemicals",
+        "mcap_cr": 138.1,
+        "pe": 35.4,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "CLCIND",
+      "rank": 13,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 18.34,
+        "price": 49.85,
+        "pct_change_1d": 4.99,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "CLC Industries Ltd",
+        "sector": "Others",
+        "ind": "Textiles",
+        "mcap_cr": 25.8,
+        "pe": -0.6,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "DCW",
+      "rank": 14,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 12.3,
+        "price": 48.81,
+        "pct_change_1d": 1.29,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "DCW Ltd",
+        "sector": "Others",
+        "ind": "Commodity Chemicals",
+        "mcap_cr": 1390.5,
+        "pe": 45.9,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "ESG",
+      "rank": 15,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 9.01,
+        "price": 43.77,
+        "pct_change_1d": 0.67,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Mirae Asset Nifty 100 ESG Sector Leaders ETF",
+        "sector": "Others",
+        "ind": "Equity",
+        "mcap_cr": null,
+        "pe": null,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "FAZE3Q",
+      "rank": 16,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 11.53,
+        "price": 585.6,
+        "pct_change_1d": 2.85,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Faze Three Ltd",
+        "sector": "Others",
+        "ind": "Textiles",
+        "mcap_cr": 1115.2,
+        "pe": 27.4,
         "eps": null,
         "52h": null,
         "52l": null,
@@ -143,15 +441,15 @@
     },
     {
       "ticker": "HPL",
-      "rank": 6,
+      "rank": 17,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 16.58,
-        "price": 310.41,
-        "pct_change_1d": 29.15,
+        "volume_ratio": 18.03,
+        "price": 288.4,
+        "pct_change_1d": 20.0,
         "above_sma10": true
       },
       "fundamental": {
@@ -168,24 +466,50 @@
       }
     },
     {
-      "ticker": "PLADAINFO",
-      "rank": 7,
+      "ticker": "INFOLLION",
+      "rank": 18,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 10.0,
-        "price": 12.85,
-        "pct_change_1d": 4.47,
+        "volume_ratio": 6.14,
+        "price": 154.95,
+        "pct_change_1d": 0.58,
         "above_sma10": true
       },
       "fundamental": {
-        "name": "Plada Infotech Services Ltd",
+        "name": "Infollion Research Services Ltd",
         "sector": "Others",
-        "ind": "Software Services",
-        "mcap_cr": 9.6,
-        "pe": 5.1,
+        "ind": "Business Support Services",
+        "mcap_cr": 211.8,
+        "pe": 16.6,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "KALYANIFRG",
+      "rank": 19,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 6.37,
+        "price": 950.15,
+        "pct_change_1d": 6.24,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Kalyani Forge Ltd",
+        "sector": "Others",
+        "ind": "Iron & Steel",
+        "mcap_cr": 219.5,
+        "pe": 26.4,
         "eps": null,
         "52h": null,
         "52l": null,

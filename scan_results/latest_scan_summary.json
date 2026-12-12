@@ -1,7 +1,7 @@
 {
-  "scan_date": "11 Dec 2026",
-  "scan_timestamp": "2026-12-11_0443",
-  "total_stocks_scanned": 3270,
+  "scan_date": "12 Dec 2026",
+  "scan_timestamp": "2026-12-12_0427",
+  "total_stocks_scanned": 3253,
   "timeframes": [
     "1W",
     "2W",
@@ -12,184 +12,174 @@
   ],
   "market_breadth": {
     "1W": {
-      "advancing": 1200,
-      "declining": 1930,
-      "unchanged": 140,
-      "advance_decline_ratio": 0.62,
-      "avg_return_pct": 25.42,
-      "median_return_pct": -0.48
+      "advancing": 1263,
+      "declining": 1856,
+      "unchanged": 134,
+      "advance_decline_ratio": 0.68,
+      "avg_return_pct": -0.17,
+      "median_return_pct": -0.36
     },
     "2W": {
-      "advancing": 1345,
-      "declining": 1848,
-      "unchanged": 77,
-      "advance_decline_ratio": 0.73,
-      "avg_return_pct": 25.84,
-      "median_return_pct": -0.58
+      "advancing": 1379,
+      "declining": 1790,
+      "unchanged": 84,
+      "advance_decline_ratio": 0.77,
+      "avg_return_pct": 0.28,
+      "median_return_pct": -0.4
     },
     "1M": {
-      "advancing": 1260,
-      "declining": 1958,
-      "unchanged": 52,
-      "advance_decline_ratio": 0.64,
-      "avg_return_pct": 25.0,
-      "median_return_pct": -2.42
+      "advancing": 1378,
+      "declining": 1828,
+      "unchanged": 47,
+      "advance_decline_ratio": 0.75,
+      "avg_return_pct": -0.47,
+      "median_return_pct": -1.41
     },
     "3M": {
-      "advancing": 1101,
-      "declining": 2086,
-      "unchanged": 36,
-      "advance_decline_ratio": 0.53,
-      "avg_return_pct": 32.62,
-      "median_return_pct": -5.65
+      "advancing": 1075,
+      "declining": 2113,
+      "unchanged": 34,
+      "advance_decline_ratio": 0.51,
+      "avg_return_pct": 3.57,
+      "median_return_pct": -5.78
     },
     "6M": {
-      "advancing": 1369,
-      "declining": 1519,
-      "unchanged": 20,
-      "advance_decline_ratio": 0.9,
-      "avg_return_pct": 37.51,
-      "median_return_pct": -1.54
+      "advancing": 1344,
+      "declining": 1545,
+      "unchanged": 18,
+      "advance_decline_ratio": 0.87,
+      "avg_return_pct": 5.68,
+      "median_return_pct": -2.34
     },
     "12M": {
-      "advancing": 1170,
-      "declining": 1619,
-      "unchanged": 11,
-      "advance_decline_ratio": 0.72,
-      "avg_return_pct": 9.17,
-      "median_return_pct": -6.66
+      "advancing": 1190,
+      "declining": 1600,
+      "unchanged": 9,
+      "advance_decline_ratio": 0.74,
+      "avg_return_pct": 6.86,
+      "median_return_pct": -5.81
     }
   },
   "top_10_by_timeframe": {
     "1W": [
       {
-        "ticker": "NV20",
-        "last_close": 12684.15,
-        "1W": 84180.07
-      },
-      {
         "ticker": "SGLRES",
-        "last_close": 3.79,
-        "1W": 62.66
-      },
-      {
-        "ticker": "ORCHASP",
-        "last_close": 2.16,
-        "1W": 48.97
+        "last_close": 3.49,
+        "1W": 49.79
       },
       {
         "ticker": "QUICKHEAL",
-        "last_close": 234.18,
-        "1W": 44.99
+        "last_close": 224.65,
+        "1W": 39.09
       },
       {
-        "ticker": "HPL",
-        "last_close": 310.41,
-        "1W": 30.73
+        "ticker": "ORCHASP",
+        "last_close": 1.98,
+        "1W": 36.55
       },
       {
         "ticker": "GOLDTECH",
-        "last_close": 50.74,
-        "1W": 28.42
+        "last_close": 52.55,
+        "1W": 33.0
       },
       {
-        "ticker": "MITTAL",
-        "last_close": 0.87,
-        "1W": 26.09
+        "ticker": "PHANTOMFX",
+        "last_close": 117.75,
+        "1W": 27.37
       },
       {
-        "ticker": "NDL",
-        "last_close": 2.64,
-        "1W": 23.36
+        "ticker": "EMAMIREAL",
+        "last_close": 82.97,
+        "1W": 25.96
       },
       {
         "ticker": "SHANTIGEAR",
-        "last_close": 554.0,
-        "1W": 22.4
+        "last_close": 560.65,
+        "1W": 23.87
       },
       {
-        "ticker": "BEARDSELL",
-        "last_close": 32.2,
-        "1W": 21.88
+        "ticker": "HPL",
+        "last_close": 288.4,
+        "1W": 21.46
+      },
+      {
+        "ticker": "EBIX",
+        "last_close": 17.75,
+        "1W": 20.83
+      },
+      {
+        "ticker": "NDL",
+        "last_close": 2.58,
+        "1W": 20.56
       }
     ],
     "2W": [
       {
-        "ticker": "NV20",
-        "last_close": 12684.15,
-        "2W": 84068.22
-      },
-      {
         "ticker": "ORCHASP",
-        "last_close": 2.16,
-        "2W": 100.0
+        "last_close": 1.98,
+        "2W": 83.33
       },
       {
         "ticker": "SGLRES",
-        "last_close": 3.79,
-        "2W": 79.62
-      },
-      {
-        "ticker": "QUICKHEAL",
-        "last_close": 234.18,
-        "2W": 63.98
+        "last_close": 3.49,
+        "2W": 65.4
       },
       {
         "ticker": "SUNREST",
-        "last_close": 70.5,
-        "2W": 60.59
-      },
-      {
-        "ticker": "DIGIKORE",
-        "last_close": 39.55,
-        "2W": 60.45
-      },
-      {
-        "ticker": "EMUDHRA",
-        "last_close": 555.95,
-        "2W": 59.64
+        "last_close": 70.4,
+        "2W": 60.36
       },
       {
         "ticker": "TRU",
-        "last_close": 6.04,
-        "2W": 54.87
+        "last_close": 6.22,
+        "2W": 59.49
+      },
+      {
+        "ticker": "QUICKHEAL",
+        "last_close": 224.65,
+        "2W": 57.31
+      },
+      {
+        "ticker": "PHANTOMFX",
+        "last_close": 117.75,
+        "2W": 56.9
+      },
+      {
+        "ticker": "EMUDHRA",
+        "last_close": 537.9,
+        "2W": 54.46
+      },
+      {
+        "ticker": "DIGIKORE",
+        "last_close": 37.6,
+        "2W": 52.54
       },
       {
         "ticker": "BI",
-        "last_close": 125.0,
-        "2W": 53.07
+        "last_close": 120.62,
+        "2W": 47.71
       },
       {
-        "ticker": "SAKSOFT",
-        "last_close": 170.38,
-        "2W": 45.15
+        "ticker": "NEUEON",
+        "last_close": 13.62,
+        "2W": 42.92
       }
     ],
     "1M": [
       {
-        "ticker": "NV20",
-        "last_close": 12684.15,
-        "1M": 86718.28
-      },
-      {
         "ticker": "SUNREST",
-        "last_close": 70.5,
-        "1M": 97.48
+        "last_close": 70.4,
+        "1M": 97.2
       },
       {
         "ticker": "ORCHASP",
-        "last_close": 2.16,
-        "1M": 87.83
+        "last_close": 1.98,
+        "1M": 81.65
       },
       {
-        "ticker": "QUICKTOUCH",
-        "last_close": 24.75,
-        "1M": 84.7
-      },
-      {
-        "ticker": "SGLRES",
-        "last_close": 3.79,
-        "1M": 82.21
+        "ticker": "WOMANCART",
+        "last_close": 127.7,
+        "1M": 73.04
       },
       {
         "ticker": "EASTSILK",
@@ -197,32 +187,37 @@
         "1M": 70.21
       },
       {
-        "ticker": "VCL",
-        "last_close": 2.65,
-        "1M": 65.63
+        "ticker": "GREAVESCOT",
+        "last_close": 345.85,
+        "1M": 69.56
       },
       {
-        "ticker": "ASPIRE",
-        "last_close": 25.2,
-        "1M": 65.25
-      },
-      {
-        "ticker": "BI",
-        "last_close": 125.0,
-        "1M": 63.21
+        "ticker": "PHANTOMFX",
+        "last_close": 117.75,
+        "1M": 68.94
       },
       {
         "ticker": "SUPREMEENG",
-        "last_close": 8.08,
-        "1M": 61.92
+        "last_close": 8.23,
+        "1M": 64.93
+      },
+      {
+        "ticker": "SHALPAINTS",
+        "last_close": 133.38,
+        "1M": 64.52
+      },
+      {
+        "ticker": "SGLRES",
+        "last_close": 3.49,
+        "1M": 63.08
+      },
+      {
+        "ticker": "BI",
+        "last_close": 120.62,
+        "1M": 62.36
       }
     ],
     "3M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12684.15,
-        "3M": 93440.93
-      },
       {
         "ticker": "SRIRAM",
         "last_close": 1603.17,
@@ -230,8 +225,8 @@
       },
       {
         "ticker": "MELSTAR",
-        "last_close": 339.5,
-        "3M": 7888.24
+        "last_close": 342.95,
+        "3M": 7969.41
       },
       {
         "ticker": "QUINTEGRA",
@@ -240,60 +235,65 @@
       },
       {
         "ticker": "DSKULKARNI",
-        "last_close": 64.46,
+        "last_close": 63.2,
         "3M": 206.95
       },
       {
         "ticker": "CUBEXTUB",
-        "last_close": 222.6,
-        "3M": 188.72
+        "last_close": 214.77,
+        "3M": 178.2
       },
       {
         "ticker": "SUPREMEENG",
-        "last_close": 8.08,
-        "3M": 151.71
+        "last_close": 8.23,
+        "3M": 151.68
       },
       {
         "ticker": "GFSTEELS",
-        "last_close": 44.61,
-        "3M": 145.79
+        "last_close": 46.84,
+        "3M": 134.67
       },
       {
         "ticker": "MEGAFLEX",
         "last_close": 231.25,
-        "3M": 133.59
+        "3M": 128.96
       },
       {
         "ticker": "BAFNAPH",
-        "last_close": 659.7,
-        "3M": 118.73
+        "last_close": 672.85,
+        "3M": 118.74
+      },
+      {
+        "ticker": "QUINT",
+        "last_close": 85.21,
+        "3M": 117.21
       }
     ],
     "6M": [
       {
-        "ticker": "NV20",
-        "last_close": 12684.15,
-        "6M": 90825.81
-      },
-      {
         "ticker": "MELSTAR",
-        "last_close": 339.5,
-        "6M": 7888.24
+        "last_close": 342.95,
+        "6M": 7969.41
       },
       {
         "ticker": "SUPREMEENG",
-        "last_close": 8.08,
-        "6M": 648.15
+        "last_close": 8.23,
+        "6M": 628.32
       },
       {
         "ticker": "MBECL",
-        "last_close": 353.5,
-        "6M": 440.52
+        "last_close": 346.6,
+        "6M": 429.97
       },
       {
         "ticker": "DSKULKARNI",
-        "last_close": 64.46,
-        "6M": 375.72
+        "last_close": 63.2,
+        "6M": 366.42
+      },
+      {
+        "ticker": "BAFNAPH",
+        "last_close": 672.85,
+        "6M": 305.67
       },
       {
         "ticker": "QUINTEGRA",
@@ -301,76 +301,76 @@
         "6M": 285.51
       },
       {
-        "ticker": "BAFNAPH",
-        "last_close": 659.7,
-        "6M": 277.88
-      },
-      {
         "ticker": "KABRAEXTRU",
-        "last_close": 795.1,
-        "6M": 248.87
+        "last_close": 801.1,
+        "6M": 241.82
       },
       {
         "ticker": "TBZ",
-        "last_close": 540.0,
-        "6M": 227.36
+        "last_close": 541.85,
+        "6M": 224.94
       },
       {
         "ticker": "CUPID",
-        "last_close": 471.4,
-        "6M": 203.78
+        "last_close": 470.1,
+        "6M": 212.17
+      },
+      {
+        "ticker": "ESCONET",
+        "last_close": 328.2,
+        "6M": 194.88
       }
     ],
     "12M": [
       {
-        "ticker": "NV20",
-        "last_close": 12684.15,
-        "12M": 8156.3
-      },
-      {
         "ticker": "MELSTAR",
-        "last_close": 339.5,
-        "12M": 7888.24
+        "last_close": 342.95,
+        "12M": 7969.41
       },
       {
         "ticker": "ARIHANT",
-        "last_close": 849.4,
-        "12M": 2042.24
-      },
-      {
-        "ticker": "PRIZOR",
-        "last_close": 1518.85,
-        "12M": 562.53
+        "last_close": 857.15,
+        "12M": 2061.79
       },
       {
         "ticker": "SUPREMEENG",
-        "last_close": 8.08,
-        "12M": 562.3
+        "last_close": 8.23,
+        "12M": 542.97
       },
       {
         "ticker": "STLTECH",
-        "last_close": 589.4,
-        "12M": 502.47
+        "last_close": 615.65,
+        "12M": 540.63
       },
       {
         "ticker": "CUPID",
-        "last_close": 471.4,
-        "12M": 497.62
+        "last_close": 470.1,
+        "12M": 503.31
+      },
+      {
+        "ticker": "PRIZOR",
+        "last_close": 1514.5,
+        "12M": 500.63
       },
       {
         "ticker": "SIGMAADV",
-        "last_close": 983.2,
-        "12M": 441.05
+        "last_close": 1007.3,
+        "12M": 454.41
       },
       {
         "ticker": "MBECL",
-        "last_close": 353.5,
-        "12M": 440.52
+        "last_close": 346.6,
+        "12M": 429.97
       },
       {
         "ticker": "BAFNAPH",
-        "last_close": 659.7,
-        "12M": 379.85
+        "last_close": 672.85,
+        "12M": 380.78
+      },
+      {
+        "ticker": "ROLLT",
+        "last_close": 5.65,
+        "12M": 370.83
       }
     ]
   }
