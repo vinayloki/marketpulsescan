@@ -1,5 +1,5 @@
 {
-  "generated": "07 Dec 2026 05:20",
+  "generated": "14 Dec 2026 11:58",
   "backtest_file": "/home/runner/work/marketpulsescan/marketpulsescan/scan_results/backtest_results.json",
   "config": {
     "take_profit_pct": 4.0,
@@ -15,82 +15,82 @@
   },
   "mode_a": {
     "mode": "A",
-    "total_trades": 14692,
-    "wins": 8119,
-    "losses": 6573,
-    "win_rate_pct": 55.3,
+    "total_trades": 15015,
+    "wins": 8275,
+    "losses": 6740,
+    "win_rate_pct": 55.1,
     "avg_win_pct": 3.57,
-    "avg_loss_pct": -4.44,
-    "expectancy_pct": -0.01,
-    "profit_factor": 0.472,
-    "total_pnl": -7278835.22,
-    "final_capital": -6278835.22,
-    "total_return_pct": -727.88,
-    "max_drawdown_pct": 566.2,
-    "max_drawdown_abs": 7673484.81,
-    "max_dd_peak_date": "2026-02-12",
+    "avg_loss_pct": -4.42,
+    "expectancy_pct": -0.02,
+    "profit_factor": 0.47,
+    "total_pnl": -8673121.67,
+    "final_capital": -7673121.67,
+    "total_return_pct": -867.31,
+    "max_drawdown_pct": 442.63,
+    "max_drawdown_abs": 9959677.58,
+    "max_dd_peak_date": "2026-02-27",
     "max_dd_trough_date": "2026-05-18",
-    "sharpe_like": -1.43,
+    "sharpe_like": -1.36,
     "avg_holding_days": 3.3,
     "exit_reasons": {
-      "TP": 6846,
-      "SL": 3328,
-      "TIME": 4518
+      "TP": 6985,
+      "SL": 3403,
+      "TIME": 4627
     },
-    "trades_in_3_5pct": 6895,
+    "trades_in_3_5pct": 7035,
     "trades_over_target": 0,
     "target_hit_rate_pct": 46.9,
     "can_achieve_3_5pct_goal": false,
     "viability_verdict": "NOT VIABLE — negative expectancy, fundamental revision needed",
     "regime_breakdown": {
       "Bull": {
-        "trades": 14563,
-        "win_rate_pct": 55.3,
+        "trades": 14916,
+        "win_rate_pct": 55.1,
         "avg_return": -0.01,
         "expectancy": -0.01,
-        "total_pnl": -7277679.07
+        "total_pnl": -8674251.05
       },
       "Sideways": {
-        "trades": 97,
-        "win_rate_pct": 48.5,
-        "avg_return": -0.81,
-        "expectancy": -0.81,
-        "total_pnl": -1543.89
+        "trades": 58,
+        "win_rate_pct": 44.8,
+        "avg_return": -1.35,
+        "expectancy": -1.35,
+        "total_pnl": -538.02
       },
       "Bear": {
-        "trades": 32,
-        "win_rate_pct": 62.5,
-        "avg_return": 0.53,
-        "expectancy": 0.53,
-        "total_pnl": 387.74
+        "trades": 41,
+        "win_rate_pct": 63.4,
+        "avg_return": 0.39,
+        "expectancy": 0.39,
+        "total_pnl": 1667.4
       }
     },
     "signal_breakdown": {
       "BREAKOUT": {
-        "trades": 49,
-        "win_rate_pct": 67.3,
-        "avg_return": 1.41,
+        "trades": 53,
+        "win_rate_pct": 64.2,
+        "avg_return": 1.07,
         "best_trade": 4.04,
         "worst_trade": -7.87
       },
       "MOMENTUM": {
-        "trades": 12841,
-        "win_rate_pct": 55.6,
+        "trades": 13129,
+        "win_rate_pct": 55.5,
         "avg_return": 0.04,
         "best_trade": 4.4,
         "worst_trade": -15.91
       },
       "VOLUME": {
-        "trades": 346,
+        "trades": 336,
         "win_rate_pct": 50.6,
-        "avg_return": -0.94,
+        "avg_return": -0.89,
         "best_trade": 4.05,
         "worst_trade": -12.11
       },
       "MULTI": {
-        "trades": 1456,
-        "win_rate_pct": 53.1,
-        "avg_return": -0.35,
+        "trades": 1497,
+        "win_rate_pct": 52.6,
+        "avg_return": -0.39,
         "best_trade": 4.12,
         "worst_trade": -14.61
       }
@@ -98,91 +98,91 @@
     "monthly_dist": [
       {
         "month": "2026-02",
-        "trades": 594,
-        "wins": 356,
-        "pnl": 286803.59,
-        "return_pct": 28.68,
-        "win_rate": 59.9
+        "trades": 374,
+        "wins": 250,
+        "pnl": 1126361.1,
+        "return_pct": 112.64,
+        "win_rate": 66.8
       },
       {
         "month": "2026-03",
-        "trades": 697,
-        "wins": 295,
-        "pnl": -1274473.03,
-        "return_pct": -127.45,
-        "win_rate": 42.3
+        "trades": 691,
+        "wins": 294,
+        "pnl": -2110301.92,
+        "return_pct": -211.03,
+        "win_rate": 42.5
       },
       {
         "month": "2026-04",
-        "trades": 1509,
-        "wins": 1078,
-        "pnl": 237506.71,
-        "return_pct": 23.75,
-        "win_rate": 71.4
+        "trades": 1504,
+        "wins": 1069,
+        "pnl": 294040.69,
+        "return_pct": 29.4,
+        "win_rate": 71.1
       },
       {
         "month": "2026-05",
-        "trades": 3619,
-        "wins": 1905,
-        "pnl": -6548890.2,
-        "return_pct": -654.89,
-        "win_rate": 52.6
+        "trades": 3637,
+        "wins": 1911,
+        "pnl": -8000487.27,
+        "return_pct": -800.05,
+        "win_rate": 52.5
       },
       {
         "month": "2026-06",
-        "trades": 2766,
+        "trades": 2763,
         "wins": 1631,
-        "pnl": 19911.62,
+        "pnl": 19907.43,
         "return_pct": 1.99,
         "win_rate": 59.0
       },
       {
         "month": "2026-07",
-        "trades": 2875,
-        "wins": 1430,
-        "pnl": -7133.84,
-        "return_pct": -0.71,
-        "win_rate": 49.7
+        "trades": 2868,
+        "wins": 1428,
+        "pnl": -7021.25,
+        "return_pct": -0.7,
+        "win_rate": 49.8
       },
       {
         "month": "2026-08",
-        "trades": 2503,
-        "wins": 1357,
-        "pnl": 8596.08,
-        "return_pct": 0.86,
-        "win_rate": 54.2
+        "trades": 2513,
+        "wins": 1365,
+        "pnl": 8520.18,
+        "return_pct": 0.85,
+        "win_rate": 54.3
       },
       {
         "month": "2026-09",
-        "trades": 100,
-        "wins": 50,
-        "pnl": -1471.82,
-        "return_pct": -0.15,
-        "win_rate": 50.0
+        "trades": 627,
+        "wins": 304,
+        "pnl": -5735.96,
+        "return_pct": -0.57,
+        "win_rate": 48.5
       },
       {
         "month": "2026-10",
-        "trades": 10,
+        "trades": 11,
         "wins": 4,
-        "pnl": -146.98,
-        "return_pct": -0.01,
-        "win_rate": 40.0
+        "pnl": -163.62,
+        "return_pct": -0.02,
+        "win_rate": 36.4
       },
       {
         "month": "2026-11",
-        "trades": 10,
-        "wins": 8,
-        "pnl": 130.95,
+        "trades": 13,
+        "wins": 10,
+        "pnl": 102.42,
         "return_pct": 0.01,
-        "win_rate": 80.0
+        "win_rate": 76.9
       },
       {
         "month": "2026-12",
-        "trades": 9,
-        "wins": 5,
-        "pnl": 331.7,
-        "return_pct": 0.03,
-        "win_rate": 55.6
+        "trades": 14,
+        "wins": 9,
+        "pnl": 1656.53,
+        "return_pct": 0.17,
+        "win_rate": 64.3
       }
     ],
     "return_histogram": [
@@ -197,7 +197,7 @@
         "range_low": -13.9,
         "range_high": -11.8,
         "label": "-13.9% to -11.8%",
-        "count": 11,
+        "count": 10,
         "pct_of_total": 0.1
       },
       {
@@ -211,84 +211,83 @@
         "range_low": -9.8,
         "range_high": -7.8,
         "label": "-9.8% to -7.8%",
-        "count": 542,
+        "count": 549,
         "pct_of_total": 3.7
       },
       {
         "range_low": -7.8,
         "range_high": -5.8,
         "label": "-7.8% to -5.8%",
-        "count": 1595,
-        "pct_of_total": 10.9
+        "count": 1629,
+        "pct_of_total": 10.8
       },
       {
         "range_low": -5.8,
         "range_high": -3.7,
         "label": "-5.8% to -3.7%",
-        "count": 1713,
+        "count": 1754,
         "pct_of_total": 11.7
       },
       {
         "range_low": -3.7,
         "range_high": -1.7,
         "label": "-3.7% to -1.7%",
-        "count": 1356,
-        "pct_of_total": 9.2
+        "count": 1409,
+        "pct_of_total": 9.4
       },
       {
         "range_low": -1.7,
         "range_high": 0.3,
         "label": "-1.7% to +0.3%",
-        "count": 1500,
-        "pct_of_total": 10.2
+        "count": 1540,
+        "pct_of_total": 10.3
       },
       {
         "range_low": 0.3,
         "range_high": 2.4,
         "label": "+0.3% to +2.4%",
-        "count": 899,
+        "count": 909,
         "pct_of_total": 6.1
       },
       {
         "range_low": 2.4,
         "range_high": 4.4,
         "label": "+2.4% to +4.4%",
-        "count": 7003,
-        "pct_of_total": 47.7
+        "count": 7142,
+        "pct_of_total": 47.6
       }
     ],
     "weekly_returns": [
-      4.09,
-      -11.78,
-      36.37,
-      -121.47,
-      -4.54,
-      -0.82,
-      -0.49,
-      -0.18,
-      0.9,
-      2.44,
-      6.48,
-      13.99,
-      96.42,
-      -421.97,
-      -330.14,
+      56.11,
+      56.53,
+      -203.45,
+      -6.0,
+      -0.8,
+      -0.61,
+      -0.22,
+      1.13,
+      3.22,
+      8.08,
+      17.03,
+      116.66,
+      -518.39,
+      -399.13,
       0.8,
       0.32,
-      0.11,
-      1.33,
+      0.12,
+      1.32,
       0.14,
       0.89,
       -0.54,
       0.14,
-      -0.57,
-      -0.54,
-      0.82,
-      0.25,
+      -0.55,
+      -0.55,
+      0.83,
+      0.23,
       -0.15,
       0.04,
-      -0.11,
-      -0.12,
+      -0.22,
+      -0.43,
       -0.01,
       -0.02,
       0.01,
@@ -299,677 +298,678 @@
       0.0,
       -0.0,
       0.0,
-      -0.07,
       0.01,
-      0.1
+      -0.07,
+      0.23,
+      0.0
     ],
     "equity_curve": [
       {
         "date": "2026-09-07",
-        "ticker": "CRISIL",
-        "equity": -6278046.32,
-        "drawdown_pct": 563.24
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "ETERNAL",
-        "equity": -6278050.52,
-        "drawdown_pct": 563.24
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "NAZARA",
-        "equity": -6278052.92,
-        "drawdown_pct": 563.24
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "OFSS",
-        "equity": -6278585.71,
-        "drawdown_pct": 563.28
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "STOVEKRAFT",
-        "equity": -6278583.81,
-        "drawdown_pct": 563.28
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "SUVEN",
-        "equity": -6278600.66,
-        "drawdown_pct": 563.28
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "TBOTEK",
-        "equity": -6278645.26,
-        "drawdown_pct": 563.28
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "TMB",
-        "equity": -6278642.81,
-        "drawdown_pct": 563.28
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "UNIPARTS",
-        "equity": -6278638.51,
-        "drawdown_pct": 563.28
-      },
-      {
-        "date": "2026-09-07",
-        "ticker": "VENKEYS",
-        "equity": -6278684.94,
-        "drawdown_pct": 563.28
+        "ticker": "YASHO",
+        "equity": -7674251.05,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-08",
         "ticker": "ANUHPHR",
-        "equity": -6278681.26,
-        "drawdown_pct": 563.28
+        "equity": -7674247.37,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-08",
         "ticker": "GANESHBE",
-        "equity": -6278690.59,
-        "drawdown_pct": 563.28
+        "equity": -7674256.7,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-08",
         "ticker": "JOCIL",
-        "equity": -6278684.19,
-        "drawdown_pct": 563.28
+        "equity": -7674250.3,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-08",
         "ticker": "MVELECTRO",
-        "equity": -6278651.39,
-        "drawdown_pct": 563.28
+        "equity": -7674217.5,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-08",
         "ticker": "MVGJL",
-        "equity": -6278667.51,
-        "drawdown_pct": 563.28
+        "equity": -7674233.62,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-08",
         "ticker": "NRAIL",
-        "equity": -6278643.51,
-        "drawdown_pct": 563.28
+        "equity": -7674209.62,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-08",
         "ticker": "PPLPHARMA",
-        "equity": -6278634.68,
-        "drawdown_pct": 563.28
+        "equity": -7674200.79,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-08",
         "ticker": "RML",
-        "equity": -6278580.64,
-        "drawdown_pct": 563.28
+        "equity": -7674146.75,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-08",
         "ticker": "SAKAR",
-        "equity": -6278535.04,
-        "drawdown_pct": 563.27
+        "equity": -7674101.15,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-09",
         "ticker": "AEROENTER",
-        "equity": -6278546.26,
-        "drawdown_pct": 563.27
+        "equity": -7674112.37,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-09",
         "ticker": "EXICOM",
-        "equity": -6278558.92,
-        "drawdown_pct": 563.27
+        "equity": -7674125.03,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-09",
         "ticker": "FCL",
-        "equity": -6278556.57,
-        "drawdown_pct": 563.27
+        "equity": -7674122.68,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-09",
         "ticker": "PDMJEPAPER",
-        "equity": -6278564.2,
-        "drawdown_pct": 563.27
+        "equity": -7674130.31,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-09",
         "ticker": "RISHABH",
-        "equity": -6278532.04,
-        "drawdown_pct": 563.27
+        "equity": -7674098.15,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-09",
         "ticker": "RUBYMILLS",
-        "equity": -6278514.23,
-        "drawdown_pct": 563.27
+        "equity": -7674080.34,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-09",
         "ticker": "XTRANET",
-        "equity": -6278502.99,
-        "drawdown_pct": 563.27
+        "equity": -7674069.1,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-10",
         "ticker": "ANANTRAJ",
-        "equity": -6278534.16,
-        "drawdown_pct": 563.27
+        "equity": -7674100.27,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-10",
         "ticker": "ARTEMISMED",
-        "equity": -6278520.26,
-        "drawdown_pct": 563.27
+        "equity": -7674086.37,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-10",
         "ticker": "MOLDTECH",
-        "equity": -6278528.08,
-        "drawdown_pct": 563.27
+        "equity": -7674094.19,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-10",
         "ticker": "MSTCLTD",
-        "equity": -6278575.41,
-        "drawdown_pct": 563.28
+        "equity": -7674141.52,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-10",
         "ticker": "RIR",
-        "equity": -6278589.62,
-        "drawdown_pct": 563.28
+        "equity": -7674155.73,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-10",
         "ticker": "STARPAPER",
-        "equity": -6278583.2,
-        "drawdown_pct": 563.28
+        "equity": -7674149.31,
+        "drawdown_pct": 441.05
       },
       {
         "date": "2026-09-11",
         "ticker": "CENTUM",
-        "equity": -6278854.84,
-        "drawdown_pct": 563.3
+        "equity": -7674420.95,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-11",
         "ticker": "HIKAL",
-        "equity": -6278874.01,
-        "drawdown_pct": 563.3
+        "equity": -7674440.12,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-11",
         "ticker": "PITTIENG",
-        "equity": -6278946.6,
-        "drawdown_pct": 563.3
+        "equity": -7674512.71,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-11",
         "ticker": "RITCO",
-        "equity": -6278966.26,
-        "drawdown_pct": 563.3
+        "equity": -7674532.37,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-15",
         "ticker": "GCSL",
-        "equity": -6278967.61,
-        "drawdown_pct": 563.3
+        "equity": -7674533.72,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-15",
         "ticker": "JKPAPER",
-        "equity": -6278985.56,
-        "drawdown_pct": 563.31
+        "equity": -7674551.67,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-15",
         "ticker": "SYRMA",
-        "equity": -6279070.63,
-        "drawdown_pct": 563.31
+        "equity": -7674636.74,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-15",
         "ticker": "TALBROAUTO",
-        "equity": -6279080.56,
-        "drawdown_pct": 563.31
+        "equity": -7674646.67,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-15",
         "ticker": "THEMISMED",
-        "equity": -6279091.8,
-        "drawdown_pct": 563.31
+        "equity": -7674657.91,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-18",
         "ticker": "QMSMEDI",
-        "equity": -6279085.14,
-        "drawdown_pct": 563.31
+        "equity": -7674651.25,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-22",
         "ticker": "AEGISVOPAK",
-        "equity": -6279105.49,
-        "drawdown_pct": 563.31
+        "equity": -7674671.6,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-22",
         "ticker": "ENGINERSIN",
-        "equity": -6279094.17,
-        "drawdown_pct": 563.31
+        "equity": -7674660.28,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-22",
         "ticker": "ORCHPHARMA",
-        "equity": -6279050.57,
-        "drawdown_pct": 563.31
+        "equity": -7674616.68,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-22",
         "ticker": "SHADOWFAX",
-        "equity": -6279039.66,
-        "drawdown_pct": 563.31
+        "equity": -7674605.77,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-22",
         "ticker": "SRHHYPOLTD",
-        "equity": -6279074.79,
-        "drawdown_pct": 563.31
+        "equity": -7674640.9,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-22",
         "ticker": "TANAA",
-        "equity": -6279061.41,
-        "drawdown_pct": 563.31
+        "equity": -7674627.52,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-22",
         "ticker": "UNIMECH",
-        "equity": -6278992.61,
-        "drawdown_pct": 563.31
+        "equity": -7674558.72,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-23",
         "ticker": "CENTUM",
-        "equity": -6278802.81,
-        "drawdown_pct": 563.29
+        "equity": -7674368.92,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-23",
         "ticker": "FILATEX",
-        "equity": -6278798.69,
-        "drawdown_pct": 563.29
+        "equity": -7674364.8,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-23",
         "ticker": "JAYKAY",
-        "equity": -6278791.13,
-        "drawdown_pct": 563.29
+        "equity": -7674357.24,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-23",
         "ticker": "KROSS",
-        "equity": -6278780.73,
-        "drawdown_pct": 563.29
+        "equity": -7674346.84,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-23",
         "ticker": "TOYAMSL",
-        "equity": -6278780.7,
-        "drawdown_pct": 563.29
+        "equity": -7674346.81,
+        "drawdown_pct": 441.06
       },
       {
         "date": "2026-09-24",
         "ticker": "AEGISLOG",
-        "equity": -6278881.13,
-        "drawdown_pct": 563.3
+        "equity": -7674447.24,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-24",
         "ticker": "RSWM",
-        "equity": -6278897.48,
-        "drawdown_pct": 563.3
+        "equity": -7674463.59,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-24",
         "ticker": "USHAMART",
-        "equity": -6278921.86,
-        "drawdown_pct": 563.3
+        "equity": -7674487.97,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-25",
         "ticker": "ACMESOLAR",
-        "equity": -6278948.89,
-        "drawdown_pct": 563.3
+        "equity": -7674515.0,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "AGI",
-        "equity": -6278969.99,
-        "drawdown_pct": 563.3
+        "equity": -7674536.1,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "AKUMS",
-        "equity": -6279000.04,
-        "drawdown_pct": 563.31
+        "equity": -7674566.15,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "GCSL",
-        "equity": -6278974.45,
-        "drawdown_pct": 563.31
+        "equity": -7674540.56,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "HARSHA",
-        "equity": -6278981.45,
-        "drawdown_pct": 563.31
+        "equity": -7674547.56,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "IVP",
-        "equity": -6278977.19,
-        "drawdown_pct": 563.31
+        "equity": -7674543.3,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "JASH",
-        "equity": -6278971.44,
-        "drawdown_pct": 563.3
+        "equity": -7674537.55,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "JYOTICNC",
-        "equity": -6279041.11,
-        "drawdown_pct": 563.31
+        "equity": -7674607.22,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "RATNAVEER",
-        "equity": -6279046.36,
-        "drawdown_pct": 563.31
+        "equity": -7674612.47,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-09-28",
         "ticker": "SHYAMMETL",
-        "equity": -6279082.86,
-        "drawdown_pct": 563.31
+        "equity": -7674648.97,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-28",
         "ticker": "SVGLOBAL",
-        "equity": -6279097.8,
-        "drawdown_pct": 563.31
+        "equity": -7674663.91,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-28",
         "ticker": "TEGA",
-        "equity": -6279216.3,
-        "drawdown_pct": 563.32
+        "equity": -7674782.41,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-30",
         "ticker": "3BBLACKBIO",
-        "equity": -6279153.3,
-        "drawdown_pct": 563.32
+        "equity": -7674719.41,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-09-30",
         "ticker": "SHUKRAMED",
-        "equity": -6279150.89,
-        "drawdown_pct": 563.32
+        "equity": -7674717.0,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-10-06",
         "ticker": "LOKESHMACH",
-        "equity": -6279133.34,
-        "drawdown_pct": 563.32
+        "equity": -7674699.45,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-10-14",
         "ticker": "WSTCSTPAPR",
-        "equity": -6279099.54,
-        "drawdown_pct": 563.31
+        "equity": -7674665.65,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-10-15",
         "ticker": "IVP",
-        "equity": -6279115.66,
-        "drawdown_pct": 563.32
+        "equity": -7674681.77,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-10-15",
         "ticker": "TCPLPACK",
-        "equity": -6278939.58,
-        "drawdown_pct": 563.3
+        "equity": -7674505.69,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-10-21",
         "ticker": "MVGJL",
-        "equity": -6278960.08,
-        "drawdown_pct": 563.3
+        "equity": -7674526.19,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-10-21",
         "ticker": "SMARTLINK",
-        "equity": -6278979.74,
-        "drawdown_pct": 563.31
+        "equity": -7674545.85,
+        "drawdown_pct": 441.07
+      },
+      {
+        "date": "2026-10-22",
+        "ticker": "RBZJEWEL",
+        "equity": -7674562.49,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-10-22",
         "ticker": "TIPSMUSIC",
-        "equity": -6279025.53,
-        "drawdown_pct": 563.31
+        "equity": -7674608.28,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-10-27",
         "ticker": "PERMAGN",
-        "equity": -6278982.69,
-        "drawdown_pct": 563.31
+        "equity": -7674565.44,
+        "drawdown_pct": 441.07
       },
       {
         "date": "2026-10-28",
         "ticker": "UPHOT",
-        "equity": -6279048.39,
-        "drawdown_pct": 563.31
+        "equity": -7674631.14,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-10-30",
         "ticker": "CRISIL",
-        "equity": -6279297.87,
-        "drawdown_pct": 563.33
+        "equity": -7674880.62,
+        "drawdown_pct": 441.09
       },
       {
         "date": "2026-11-03",
         "ticker": "WELSPUNLIV",
-        "equity": -6279288.07,
-        "drawdown_pct": 563.33
+        "equity": -7674870.82,
+        "drawdown_pct": 441.09
       },
       {
         "date": "2026-11-05",
         "ticker": "THELEELA",
-        "equity": -6279261.19,
-        "drawdown_pct": 563.33
+        "equity": -7674843.94,
+        "drawdown_pct": 441.09
       },
       {
         "date": "2026-11-11",
         "ticker": "MATRIMONY",
-        "equity": -6279236.23,
-        "drawdown_pct": 563.32
+        "equity": -7674818.98,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-11-16",
         "ticker": "GUFICBIO",
-        "equity": -6279264.36,
-        "drawdown_pct": 563.33
+        "equity": -7674847.11,
+        "drawdown_pct": 441.09
       },
       {
         "date": "2026-11-17",
         "ticker": "KANCOTEA",
-        "equity": -6279261.64,
-        "drawdown_pct": 563.33
+        "equity": -7674844.39,
+        "drawdown_pct": 441.09
+      },
+      {
+        "date": "2026-11-17",
+        "ticker": "MANAKSTEEL",
+        "equity": -7674839.44,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-11-17",
         "ticker": "RPEL",
-        "equity": -6279183.92,
-        "drawdown_pct": 563.32
+        "equity": -7674761.72,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-11-17",
         "ticker": "SANSERA",
-        "equity": -6279249.32,
-        "drawdown_pct": 563.33
+        "equity": -7674827.12,
+        "drawdown_pct": 441.08
+      },
+      {
+        "date": "2026-11-20",
+        "ticker": "ARIES",
+        "equity": -7674862.15,
+        "drawdown_pct": 441.09
+      },
+      {
+        "date": "2026-11-23",
+        "ticker": "AONESTEELS",
+        "equity": -7674860.6,
+        "drawdown_pct": 441.09
       },
       {
         "date": "2026-11-25",
         "ticker": "PERMAGN",
-        "equity": -6279196.88,
-        "drawdown_pct": 563.32
+        "equity": -7674808.16,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-11-26",
         "ticker": "MILKYMIST",
-        "equity": -6279183.12,
-        "drawdown_pct": 563.32
+        "equity": -7674794.4,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-11-27",
         "ticker": "RATNAVEER",
-        "equity": -6279166.92,
-        "drawdown_pct": 563.32
+        "equity": -7674778.2,
+        "drawdown_pct": 441.08
       },
       {
         "date": "2026-12-01",
         "ticker": "PHOENIXLTD",
-        "equity": -6279274.22,
-        "drawdown_pct": 563.33
+        "equity": -7674885.5,
+        "drawdown_pct": 441.09
       },
       {
         "date": "2026-12-01",
         "ticker": "SAMBHV",
-        "equity": -6279274.53,
-        "drawdown_pct": 563.33
+        "equity": -7674885.81,
+        "drawdown_pct": 441.09
       },
       {
         "date": "2026-12-02",
         "ticker": "IGIL",
-        "equity": -6279255.65,
-        "drawdown_pct": 563.33
+        "equity": -7674866.93,
+        "drawdown_pct": 441.09
       },
       {
         "date": "2026-12-03",
         "ticker": "BAJAJHLDNG",
-        "equity": -6279854.18,
-        "drawdown_pct": 563.37
+        "equity": -7675465.46,
+        "drawdown_pct": 441.11
       },
       {
         "date": "2026-12-03",
         "ticker": "URBANCO",
-        "equity": -6279846.68,
-        "drawdown_pct": 563.37
+        "equity": -7675457.96,
+        "drawdown_pct": 441.11
       },
       {
         "date": "2026-12-07",
         "ticker": "BOSCHLTD",
-        "equity": -6278756.68,
-        "drawdown_pct": 563.29
+        "equity": -7673316.56,
+        "drawdown_pct": 441.02
       },
       {
         "date": "2026-12-07",
         "ticker": "EIMCOELECO",
-        "equity": -6278861.48,
-        "drawdown_pct": 563.3
+        "equity": -7673314.86,
+        "drawdown_pct": 441.02
       },
       {
         "date": "2026-12-07",
         "ticker": "GAIL",
-        "equity": -6278853.92,
-        "drawdown_pct": 563.3
+        "equity": -7673307.3,
+        "drawdown_pct": 441.02
       },
       {
         "date": "2026-12-07",
         "ticker": "MANKIND",
-        "equity": -6278835.22,
-        "drawdown_pct": 563.29
+        "equity": -7673303.6,
+        "drawdown_pct": 441.02
+      },
+      {
+        "date": "2026-12-08",
+        "ticker": "FLUOROCHEM",
+        "equity": -7673085.56,
+        "drawdown_pct": 441.01
+      },
+      {
+        "date": "2026-12-09",
+        "ticker": "GFLLIMITED",
+        "equity": -7673082.78,
+        "drawdown_pct": 441.01
+      },
+      {
+        "date": "2026-12-11",
+        "ticker": "DRREDDY",
+        "equity": -7673127.67,
+        "drawdown_pct": 441.01
+      },
+      {
+        "date": "2026-12-14",
+        "ticker": "JYOTICNC",
+        "equity": -7673144.87,
+        "drawdown_pct": 441.01
+      },
+      {
+        "date": "2026-12-14",
+        "ticker": "PRIVISCL",
+        "equity": -7673121.67,
+        "drawdown_pct": 441.01
       }
     ]
   },
   "mode_b": {
     "mode": "B",
-    "total_trades": 189,
-    "wins": 107,
-    "losses": 82,
-    "win_rate_pct": 56.6,
-    "avg_win_pct": 3.64,
-    "avg_loss_pct": -4.99,
-    "expectancy_pct": -0.11,
-    "profit_factor": 0.865,
-    "total_pnl": -120225.12,
-    "final_capital": 879774.88,
-    "total_return_pct": -12.02,
-    "max_drawdown_pct": 21.31,
-    "max_drawdown_abs": 234776.69,
+    "total_trades": 193,
+    "wins": 108,
+    "losses": 85,
+    "win_rate_pct": 56.0,
+    "avg_win_pct": 3.58,
+    "avg_loss_pct": -4.94,
+    "expectancy_pct": -0.17,
+    "profit_factor": 0.813,
+    "total_pnl": -162332.12,
+    "final_capital": 837667.88,
+    "total_return_pct": -16.23,
+    "max_drawdown_pct": 22.01,
+    "max_drawdown_abs": 232477.83,
     "max_dd_peak_date": "2026-06-09",
     "max_dd_trough_date": "2026-10-30",
-    "sharpe_like": -0.87,
+    "sharpe_like": -1.33,
     "avg_holding_days": 2.5,
     "exit_reasons": {
       "TP": 94,
-      "SL": 62,
-      "TIME": 33
+      "SL": 65,
+      "TIME": 34
     },
     "trades_in_3_5pct": 94,
     "trades_over_target": 0,
-    "target_hit_rate_pct": 49.7,
+    "target_hit_rate_pct": 48.7,
     "can_achieve_3_5pct_goal": false,
     "viability_verdict": "NOT VIABLE — negative expectancy, fundamental revision needed",
     "regime_breakdown": {
       "Bull": {
         "trades": 145,
-        "win_rate_pct": 55.9,
-        "avg_return": -0.22,
-        "expectancy": -0.22,
-        "total_pnl": -120634.97
+        "win_rate_pct": 55.2,
+        "avg_return": -0.24,
+        "expectancy": -0.24,
+        "total_pnl": -152940.84
       },
       "Sideways": {
-        "trades": 15,
-        "win_rate_pct": 53.3,
-        "avg_return": -0.29,
-        "expectancy": -0.29,
-        "total_pnl": -5420.88
+        "trades": 10,
+        "win_rate_pct": 40.0,
+        "avg_return": -1.35,
+        "expectancy": -1.35,
+        "total_pnl": -13725.8
       },
       "Bear": {
-        "trades": 29,
-        "win_rate_pct": 62.1,
-        "avg_return": 0.57,
-        "expectancy": 0.57,
-        "total_pnl": 5830.73
+        "trades": 38,
+        "win_rate_pct": 63.2,
+        "avg_return": 0.42,
+        "expectancy": 0.42,
+        "total_pnl": 4334.52
       }
     },
     "signal_breakdown": {
       "MOMENTUM": {
-        "trades": 1,
+        "trades": 2,
         "win_rate_pct": 100.0,
         "avg_return": 4.0,
         "best_trade": 4.0,
         "worst_trade": 4.0
       },
       "MULTI": {
-        "trades": 188,
-        "win_rate_pct": 56.4,
-        "avg_return": -0.13,
+        "trades": 191,
+        "win_rate_pct": 55.5,
+        "avg_return": -0.21,
         "best_trade": 4.02,
         "worst_trade": -12.0
       }
@@ -977,91 +977,91 @@
     "monthly_dist": [
       {
         "month": "2026-02",
-        "trades": 13,
-        "wins": 9,
-        "pnl": 26534.13,
-        "return_pct": 2.65,
-        "win_rate": 69.2
+        "trades": 9,
+        "wins": 5,
+        "pnl": -16798.98,
+        "return_pct": -1.68,
+        "win_rate": 55.6
       },
       {
         "month": "2026-03",
-        "trades": 21,
-        "wins": 10,
-        "pnl": -64660.24,
-        "return_pct": -6.47,
-        "win_rate": 47.6
+        "trades": 20,
+        "wins": 11,
+        "pnl": -41586.97,
+        "return_pct": -4.16,
+        "win_rate": 55.0
       },
       {
         "month": "2026-04",
-        "trades": 24,
-        "wins": 19,
-        "pnl": 88616.22,
-        "return_pct": 8.86,
-        "win_rate": 79.2
+        "trades": 23,
+        "wins": 18,
+        "pnl": 84997.73,
+        "return_pct": 8.5,
+        "win_rate": 78.3
       },
       {
         "month": "2026-05",
-        "trades": 22,
+        "trades": 23,
         "wins": 13,
-        "pnl": 7270.31,
-        "return_pct": 0.73,
-        "win_rate": 59.1
+        "pnl": -12705.38,
+        "return_pct": -1.27,
+        "win_rate": 56.5
       },
       {
         "month": "2026-06",
         "trades": 20,
         "wins": 11,
-        "pnl": -22923.83,
-        "return_pct": -2.29,
+        "pnl": -12137.01,
+        "return_pct": -1.21,
         "win_rate": 55.0
       },
       {
         "month": "2026-07",
         "trades": 22,
-        "wins": 10,
-        "pnl": -76613.49,
-        "return_pct": -7.66,
-        "win_rate": 45.5
+        "wins": 9,
+        "pnl": -97045.06,
+        "return_pct": -9.7,
+        "win_rate": 40.9
       },
       {
         "month": "2026-08",
         "trades": 23,
         "wins": 9,
-        "pnl": -78858.07,
-        "return_pct": -7.89,
+        "pnl": -74608.21,
+        "return_pct": -7.46,
         "win_rate": 39.1
       },
       {
         "month": "2026-09",
         "trades": 18,
         "wins": 11,
-        "pnl": 238.63,
-        "return_pct": 0.02,
+        "pnl": 8629.45,
+        "return_pct": 0.86,
         "win_rate": 61.1
       },
       {
         "month": "2026-10",
-        "trades": 10,
+        "trades": 11,
         "wins": 4,
-        "pnl": -12638.64,
-        "return_pct": -1.26,
-        "win_rate": 40.0
+        "pnl": -15170.33,
+        "return_pct": -1.52,
+        "win_rate": 36.4
       },
       {
         "month": "2026-11",
-        "trades": 10,
-        "wins": 8,
-        "pnl": 10473.2,
-        "return_pct": 1.05,
-        "win_rate": 80.0
+        "trades": 13,
+        "wins": 10,
+        "pnl": 8447.9,
+        "return_pct": 0.84,
+        "win_rate": 76.9
       },
       {
         "month": "2026-12",
-        "trades": 6,
-        "wins": 3,
-        "pnl": 2336.66,
-        "return_pct": 0.23,
-        "win_rate": 50.0
+        "trades": 11,
+        "wins": 7,
+        "pnl": 5644.74,
+        "return_pct": 0.56,
+        "win_rate": 63.6
       }
     ],
     "return_histogram": [
@@ -1084,715 +1084,715 @@
         "range_high": -7.2,
         "label": "-8.8% to -7.2%",
         "count": 10,
-        "pct_of_total": 5.3
+        "pct_of_total": 5.2
       },
       {
         "range_low": -7.2,
         "range_high": -5.6,
         "label": "-7.2% to -5.6%",
-        "count": 22,
-        "pct_of_total": 11.6
+        "count": 23,
+        "pct_of_total": 11.9
       },
       {
         "range_low": -5.6,
         "range_high": -4.0,
         "label": "-5.6% to -4.0%",
-        "count": 25,
-        "pct_of_total": 13.2
+        "count": 26,
+        "pct_of_total": 13.5
       },
       {
         "range_low": -4.0,
         "range_high": -2.4,
         "label": "-4.0% to -2.4%",
         "count": 7,
-        "pct_of_total": 3.7
+        "pct_of_total": 3.6
       },
       {
         "range_low": -2.4,
         "range_high": -0.8,
         "label": "-2.4% to -0.8%",
-        "count": 9,
-        "pct_of_total": 4.8
+        "count": 11,
+        "pct_of_total": 5.7
       },
       {
         "range_low": -0.8,
         "range_high": 0.8,
         "label": "-0.8% to +0.8%",
-        "count": 12,
-        "pct_of_total": 6.3
+        "count": 14,
+        "pct_of_total": 7.3
       },
       {
         "range_low": 0.8,
         "range_high": 2.4,
         "label": "+0.8% to +2.4%",
-        "count": 8,
-        "pct_of_total": 4.2
+        "count": 6,
+        "pct_of_total": 3.1
       },
       {
         "range_low": 2.4,
         "range_high": 4.0,
         "label": "+2.4% to +4.0%",
         "count": 94,
-        "pct_of_total": 49.7
+        "pct_of_total": 48.7
       }
     ],
     "weekly_returns": [
-      4.39,
-      -1.75,
-      0.01,
-      -1.95,
-      -0.12,
-      -2.32,
-      -0.65,
-      -2.75,
-      2.63,
-      3.31,
-      2.98,
-      1.26,
-      3.28,
-      -3.29,
-      -1.61,
-      2.34,
-      3.41,
-      -3.92,
-      0.65,
-      -1.81,
-      1.48,
-      -5.2,
-      -0.81,
-      -5.98,
-      -4.29,
+      1.32,
+      -3.0,
+      -0.36,
+      0.67,
+      -2.14,
+      -0.93,
+      -2.69,
+      2.9,
+      3.25,
+      3.32,
+      0.32,
+      1.16,
+      -3.14,
+      -1.53,
       2.24,
-      -1.51,
-      -0.78,
-      -0.59,
-      0.2,
-      -0.47,
-      -0.46,
+      3.26,
+      -2.19,
+      0.06,
+      -1.75,
+      -1.07,
+      -4.91,
+      -0.77,
+      -5.67,
+      -4.05,
+      2.12,
+      -1.42,
       -0.75,
-      0.8,
-      0.16,
-      0.05,
-      -0.99,
-      -0.48,
-      0.37,
-      -0.09,
-      0.24,
-      -0.11,
-      0.53,
-      0.35
+      -0.57,
+      1.04,
+      -0.46,
+      -0.44,
+      -0.72,
+      0.76,
+      0.15,
+      0.04,
+      -1.25,
+      -0.45,
+      0.35,
+      -0.25,
+      0.22,
+      0.52,
+      -0.12,
+      0.72,
+      -0.04
     ],
     "equity_curve": [
       {
-        "date": "2026-06-15",
-        "ticker": "EXICOM",
-        "equity": 1057896.76,
-        "drawdown_pct": 3.98
-      },
-      {
-        "date": "2026-06-16",
-        "ticker": "SCPL",
-        "equity": 1042033.45,
-        "drawdown_pct": 5.42
-      },
-      {
-        "date": "2026-06-16",
-        "ticker": "SUDEEPPHRM",
-        "equity": 1051246.71,
-        "drawdown_pct": 4.58
-      },
-      {
-        "date": "2026-06-17",
-        "ticker": "IFCI",
-        "equity": 1059137.03,
-        "drawdown_pct": 3.87
-      },
-      {
-        "date": "2026-06-22",
-        "ticker": "ABSLAMC",
-        "equity": 1070284.09,
-        "drawdown_pct": 2.86
-      },
-      {
-        "date": "2026-06-22",
-        "ticker": "SHRIPISTON",
-        "equity": 1073219.36,
-        "drawdown_pct": 2.59
-      },
-      {
-        "date": "2026-06-23",
-        "ticker": "NOCIL",
-        "equity": 1057115.45,
-        "drawdown_pct": 4.05
-      },
-      {
-        "date": "2026-06-25",
-        "ticker": "EDELWEISS",
-        "equity": 1041022.76,
-        "drawdown_pct": 5.51
-      },
-      {
-        "date": "2026-06-30",
-        "ticker": "ABCAPITAL",
-        "equity": 1038714.88,
-        "drawdown_pct": 5.72
-      },
-      {
         "date": "2026-06-30",
         "ticker": "HAPPYFORGE",
-        "equity": 1039087.94,
-        "drawdown_pct": 5.69
+        "equity": 1005885.28,
+        "drawdown_pct": 4.75
       },
       {
         "date": "2026-06-30",
         "ticker": "KMEW",
-        "equity": 1034836.59,
-        "drawdown_pct": 6.07
+        "equity": 1001769.39,
+        "drawdown_pct": 5.14
       },
       {
         "date": "2026-07-01",
         "ticker": "WHEELS",
-        "equity": 1019427.52,
-        "drawdown_pct": 7.47
+        "equity": 986792.35,
+        "drawdown_pct": 6.56
       },
       {
         "date": "2026-07-02",
         "ticker": "IOLCP",
-        "equity": 1027312.96,
-        "drawdown_pct": 6.76
+        "equity": 994424.35,
+        "drawdown_pct": 5.84
       },
       {
         "date": "2026-07-02",
         "ticker": "MACPOWER",
-        "equity": 1034981.95,
-        "drawdown_pct": 6.06
-      },
-      {
-        "date": "2026-07-02",
-        "ticker": "ZYDUSWELL",
-        "equity": 1045320.46,
-        "drawdown_pct": 5.12
+        "equity": 1001878.82,
+        "drawdown_pct": 5.13
       },
       {
         "date": "2026-07-03",
         "ticker": "ACUTAAS",
-        "equity": 1055780.61,
+        "equity": 1012052.39,
         "drawdown_pct": 4.17
+      },
+      {
+        "date": "2026-07-03",
+        "ticker": "CGPOWER",
+        "equity": 997025.08,
+        "drawdown_pct": 5.59
       },
       {
         "date": "2026-07-07",
         "ticker": "AARTECH",
-        "equity": 1039938.12,
-        "drawdown_pct": 5.61
+        "equity": 982065.1,
+        "drawdown_pct": 7.01
       },
       {
         "date": "2026-07-07",
         "ticker": "MAZDA",
-        "equity": 1024118.74,
-        "drawdown_pct": 7.05
+        "equity": 967121.53,
+        "drawdown_pct": 8.42
       },
       {
         "date": "2026-07-08",
         "ticker": "ABDL",
-        "equity": 1008286.13,
-        "drawdown_pct": 8.48
+        "equity": 952172.61,
+        "drawdown_pct": 9.84
       },
       {
         "date": "2026-07-08",
         "ticker": "IMPAL",
-        "equity": 992470.61,
-        "drawdown_pct": 9.92
+        "equity": 937260.83,
+        "drawdown_pct": 11.25
       },
       {
         "date": "2026-07-09",
         "ticker": "WELCORP",
-        "equity": 1003780.01,
-        "drawdown_pct": 8.89
+        "equity": 947952.23,
+        "drawdown_pct": 10.24
       },
       {
         "date": "2026-07-14",
         "ticker": "PLASTIBLEN",
-        "equity": 1014834.03,
-        "drawdown_pct": 7.89
+        "equity": 958386.24,
+        "drawdown_pct": 9.25
       },
       {
         "date": "2026-07-14",
         "ticker": "TAINWALCHM",
-        "equity": 999791.62,
-        "drawdown_pct": 9.25
+        "equity": 944172.09,
+        "drawdown_pct": 10.59
       },
       {
         "date": "2026-07-17",
         "ticker": "BEPL",
-        "equity": 1010581.26,
-        "drawdown_pct": 8.27
+        "equity": 954362.32,
+        "drawdown_pct": 9.63
       },
       {
         "date": "2026-07-17",
         "ticker": "KICL",
-        "equity": 995657.21,
-        "drawdown_pct": 9.63
+        "equity": 940237.77,
+        "drawdown_pct": 10.97
       },
       {
         "date": "2026-07-20",
         "ticker": "NIVABUPA",
-        "equity": 984154.86,
-        "drawdown_pct": 10.67
+        "equity": 929376.22,
+        "drawdown_pct": 12.0
       },
       {
         "date": "2026-07-21",
         "ticker": "JSFB",
-        "equity": 994569.84,
-        "drawdown_pct": 9.73
+        "equity": 939212.59,
+        "drawdown_pct": 11.06
       },
       {
         "date": "2026-07-22",
         "ticker": "TIPSMUSIC",
-        "equity": 979845.99,
-        "drawdown_pct": 11.06
+        "equity": 925311.54,
+        "drawdown_pct": 12.38
       },
       {
         "date": "2026-07-24",
         "ticker": "LLOYDSENT",
-        "equity": 965098.32,
-        "drawdown_pct": 12.4
+        "equity": 911386.02,
+        "drawdown_pct": 13.7
       },
       {
         "date": "2026-07-24",
         "ticker": "NAVINFLUOR",
-        "equity": 950541.58,
-        "drawdown_pct": 13.72
+        "equity": 897490.95,
+        "drawdown_pct": 15.01
       },
       {
         "date": "2026-07-24",
         "ticker": "SAREGAMA",
-        "equity": 935810.38,
-        "drawdown_pct": 15.06
+        "equity": 883561.65,
+        "drawdown_pct": 16.33
       },
       {
         "date": "2026-07-31",
         "ticker": "GPTHEALTH",
-        "equity": 946613.12,
-        "drawdown_pct": 14.08
+        "equity": 893763.51,
+        "drawdown_pct": 15.37
       },
       {
         "date": "2026-07-31",
         "ticker": "RKFORGE",
-        "equity": 958223.1,
-        "drawdown_pct": 13.03
+        "equity": 904724.33,
+        "drawdown_pct": 14.33
       },
       {
         "date": "2026-08-03",
         "ticker": "CREDITACC",
-        "equity": 950267.89,
-        "drawdown_pct": 13.75
+        "equity": 897221.12,
+        "drawdown_pct": 15.04
       },
       {
         "date": "2026-08-03",
         "ticker": "FAIRCHEMOR",
-        "equity": 936239.23,
-        "drawdown_pct": 15.02
+        "equity": 883981.22,
+        "drawdown_pct": 16.29
       },
       {
         "date": "2026-08-03",
         "ticker": "LLOYDSME",
-        "equity": 940229.54,
-        "drawdown_pct": 14.66
-      },
-      {
-        "date": "2026-08-04",
-        "ticker": "KHAITANLTD",
-        "equity": 926126.78,
+        "equity": 887745.13,
         "drawdown_pct": 15.94
       },
       {
         "date": "2026-08-04",
+        "ticker": "KHAITANLTD",
+        "equity": 874424.77,
+        "drawdown_pct": 17.2
+      },
+      {
+        "date": "2026-08-04",
         "ticker": "SHALPAINTS",
-        "equity": 932215.66,
-        "drawdown_pct": 15.39
+        "equity": 880175.01,
+        "drawdown_pct": 16.65
       },
       {
         "date": "2026-08-05",
         "ticker": "IGPL",
-        "equity": 943409.72,
-        "drawdown_pct": 14.37
+        "equity": 890739.53,
+        "drawdown_pct": 15.65
       },
       {
         "date": "2026-08-06",
         "ticker": "RANEHOLDIN",
-        "equity": 929378.01,
-        "drawdown_pct": 15.64
+        "equity": 877482.57,
+        "drawdown_pct": 16.91
       },
       {
         "date": "2026-08-07",
         "ticker": "ABCAPITAL",
-        "equity": 915285.03,
-        "drawdown_pct": 16.92
-      },
-      {
-        "date": "2026-08-12",
-        "ticker": "NRBBEARING",
-        "equity": 901563.52,
+        "equity": 864178.51,
         "drawdown_pct": 18.17
       },
       {
         "date": "2026-08-12",
+        "ticker": "NRBBEARING",
+        "equity": 851227.87,
+        "drawdown_pct": 19.4
+      },
+      {
+        "date": "2026-08-12",
         "ticker": "POLYPLEX",
-        "equity": 913907.59,
-        "drawdown_pct": 17.05
+        "equity": 862912.34,
+        "drawdown_pct": 18.29
       },
       {
         "date": "2026-08-13",
         "ticker": "GRASIM",
-        "equity": 900191.65,
-        "drawdown_pct": 18.29
+        "equity": 850003.22,
+        "drawdown_pct": 19.51
       },
       {
         "date": "2026-08-17",
         "ticker": "SUMICHEM",
-        "equity": 898413.71,
-        "drawdown_pct": 18.46
+        "equity": 848326.53,
+        "drawdown_pct": 19.67
       },
       {
         "date": "2026-08-17",
         "ticker": "TITAN",
-        "equity": 896435.71,
-        "drawdown_pct": 18.63
+        "equity": 846456.03,
+        "drawdown_pct": 19.85
       },
       {
         "date": "2026-08-18",
         "ticker": "ASIANENE",
-        "equity": 903503.16,
-        "drawdown_pct": 17.99
+        "equity": 853131.79,
+        "drawdown_pct": 19.22
       },
       {
         "date": "2026-08-18",
         "ticker": "MODTHREAD",
-        "equity": 910592.76,
-        "drawdown_pct": 17.35
+        "equity": 859825.39,
+        "drawdown_pct": 18.58
       },
       {
         "date": "2026-08-18",
         "ticker": "RISHABH",
-        "equity": 897192.71,
-        "drawdown_pct": 18.57
+        "equity": 847135.59,
+        "drawdown_pct": 19.78
       },
       {
         "date": "2026-08-19",
         "ticker": "KINGFA",
-        "equity": 884016.98,
-        "drawdown_pct": 19.76
+        "equity": 834602.58,
+        "drawdown_pct": 20.97
       },
       {
         "date": "2026-08-20",
         "ticker": "KWIL",
-        "equity": 892366.1,
-        "drawdown_pct": 19.0
+        "equity": 842486.82,
+        "drawdown_pct": 20.22
       },
       {
         "date": "2026-08-26",
         "ticker": "SETL",
-        "equity": 900727.7,
-        "drawdown_pct": 18.25
+        "equity": 850386.66,
+        "drawdown_pct": 19.48
       },
       {
         "date": "2026-08-26",
         "ticker": "YATHARTH",
-        "equity": 913088.86,
-        "drawdown_pct": 17.12
+        "equity": 862050.9,
+        "drawdown_pct": 18.37
       },
       {
         "date": "2026-08-27",
         "ticker": "SAYAJIHOTL",
-        "equity": 899719.9,
-        "drawdown_pct": 18.34
+        "equity": 849422.55,
+        "drawdown_pct": 19.57
       },
       {
         "date": "2026-08-27",
         "ticker": "SHRIPISTON",
-        "equity": 886421.03,
-        "drawdown_pct": 19.54
+        "equity": 836836.12,
+        "drawdown_pct": 20.76
       },
       {
         "date": "2026-08-31",
         "ticker": "SIEMENS",
-        "equity": 879365.03,
-        "drawdown_pct": 20.18
+        "equity": 830116.12,
+        "drawdown_pct": 21.39
       },
       {
         "date": "2026-09-04",
         "ticker": "DIFFNKG",
-        "equity": 883051.43,
-        "drawdown_pct": 19.85
+        "equity": 837085.72,
+        "drawdown_pct": 20.73
       },
       {
         "date": "2026-09-04",
         "ticker": "LENSKART",
-        "equity": 888443.11,
-        "drawdown_pct": 19.36
+        "equity": 847258.2,
+        "drawdown_pct": 19.77
       },
       {
         "date": "2026-09-07",
         "ticker": "BALRAMCHIN",
-        "equity": 890195.2,
-        "drawdown_pct": 19.2
+        "equity": 850576.32,
+        "drawdown_pct": 19.46
       },
       {
         "date": "2026-09-07",
         "ticker": "ETERNAL",
-        "equity": 887943.99,
-        "drawdown_pct": 19.41
+        "equity": 846321.71,
+        "drawdown_pct": 19.86
       },
       {
         "date": "2026-09-07",
         "ticker": "TMB",
-        "equity": 888333.54,
-        "drawdown_pct": 19.37
+        "equity": 847059.16,
+        "drawdown_pct": 19.79
       },
       {
         "date": "2026-09-08",
         "ticker": "ANUHPHR",
-        "equity": 893345.7,
-        "drawdown_pct": 18.92
+        "equity": 851839.48,
+        "drawdown_pct": 19.34
       },
       {
         "date": "2026-09-09",
         "ticker": "AEROENTER",
-        "equity": 886692.24,
-        "drawdown_pct": 19.52
+        "equity": 845488.96,
+        "drawdown_pct": 19.94
       },
       {
         "date": "2026-09-09",
         "ticker": "EXICOM",
-        "equity": 880033.08,
-        "drawdown_pct": 20.12
+        "equity": 839146.3,
+        "drawdown_pct": 20.54
       },
       {
         "date": "2026-09-09",
         "ticker": "FCL",
-        "equity": 883741.38,
-        "drawdown_pct": 19.79
+        "equity": 842680.7,
+        "drawdown_pct": 20.2
       },
       {
         "date": "2026-09-15",
         "ticker": "SYRMA",
-        "equity": 877105.92,
-        "drawdown_pct": 20.39
+        "equity": 836385.52,
+        "drawdown_pct": 20.8
       },
       {
         "date": "2026-09-18",
         "ticker": "QMSMEDI",
-        "equity": 879138.16,
-        "drawdown_pct": 20.2
+        "equity": 838317.81,
+        "drawdown_pct": 20.62
       },
       {
         "date": "2026-09-22",
         "ticker": "SHADOWFAX",
-        "equity": 883185.77,
-        "drawdown_pct": 19.84
+        "equity": 842179.95,
+        "drawdown_pct": 20.25
       },
       {
         "date": "2026-09-23",
         "ticker": "KROSS",
-        "equity": 887137.77,
-        "drawdown_pct": 19.48
-      },
-      {
-        "date": "2026-09-28",
-        "ticker": "AGI",
-        "equity": 884310.37,
-        "drawdown_pct": 19.74
-      },
-      {
-        "date": "2026-09-28",
-        "ticker": "HARSHA",
-        "equity": 882525.37,
+        "equity": 845944.75,
         "drawdown_pct": 19.9
       },
       {
         "date": "2026-09-28",
+        "ticker": "AGI",
+        "equity": 843243.95,
+        "drawdown_pct": 20.15
+      },
+      {
+        "date": "2026-09-28",
+        "ticker": "HARSHA",
+        "equity": 841535.95,
+        "drawdown_pct": 20.31
+      },
+      {
+        "date": "2026-09-28",
         "ticker": "JYOTICNC",
-        "equity": 875976.39,
-        "drawdown_pct": 20.49
+        "equity": 835265.65,
+        "drawdown_pct": 20.91
       },
       {
         "date": "2026-09-30",
         "ticker": "3BBLACKBIO",
-        "equity": 877803.39,
-        "drawdown_pct": 20.33
+        "equity": 837029.65,
+        "drawdown_pct": 20.74
       },
       {
         "date": "2026-09-30",
         "ticker": "SHUKRAMED",
-        "equity": 879603.66,
-        "drawdown_pct": 20.16
+        "equity": 838745.57,
+        "drawdown_pct": 20.58
       },
       {
         "date": "2026-10-06",
         "ticker": "LOKESHMACH",
-        "equity": 881183.16,
-        "drawdown_pct": 20.02
+        "equity": 840237.32,
+        "drawdown_pct": 20.44
       },
       {
         "date": "2026-10-14",
         "ticker": "WSTCSTPAPR",
-        "equity": 883008.36,
-        "drawdown_pct": 19.85
+        "equity": 841994.92,
+        "drawdown_pct": 20.27
       },
       {
         "date": "2026-10-15",
         "ticker": "IVP",
-        "equity": 879719.88,
-        "drawdown_pct": 20.15
+        "equity": 838851.52,
+        "drawdown_pct": 20.57
       },
       {
         "date": "2026-10-15",
         "ticker": "TCPLPACK",
-        "equity": 881656.76,
-        "drawdown_pct": 19.98
+        "equity": 840612.32,
+        "drawdown_pct": 20.4
       },
       {
         "date": "2026-10-21",
         "ticker": "MVGJL",
-        "equity": 878356.26,
-        "drawdown_pct": 20.28
+        "equity": 837475.82,
+        "drawdown_pct": 20.7
       },
       {
         "date": "2026-10-21",
         "ticker": "SMARTLINK",
-        "equity": 875053.38,
-        "drawdown_pct": 20.58
+        "equity": 834330.22,
+        "drawdown_pct": 21.0
+      },
+      {
+        "date": "2026-10-22",
+        "ticker": "RBZJEWEL",
+        "equity": 831185.26,
+        "drawdown_pct": 21.29
       },
       {
         "date": "2026-10-22",
         "ticker": "TIPSMUSIC",
-        "equity": 871756.83,
-        "drawdown_pct": 20.87
+        "equity": 828071.85,
+        "drawdown_pct": 21.59
       },
       {
         "date": "2026-10-27",
         "ticker": "PERMAGN",
-        "equity": 873427.59,
-        "drawdown_pct": 20.72
+        "equity": 829656.93,
+        "drawdown_pct": 21.44
       },
       {
         "date": "2026-10-28",
         "ticker": "UPHOT",
-        "equity": 870208.29,
-        "drawdown_pct": 21.02
+        "equity": 826569.03,
+        "drawdown_pct": 21.73
       },
       {
         "date": "2026-10-30",
         "ticker": "CRISIL",
-        "equity": 866965.02,
-        "drawdown_pct": 21.31
+        "equity": 823575.24,
+        "drawdown_pct": 22.01
       },
       {
         "date": "2026-11-03",
         "ticker": "WELSPUNLIV",
-        "equity": 868768.22,
-        "drawdown_pct": 21.15
+        "equity": 825280.44,
+        "drawdown_pct": 21.85
       },
       {
         "date": "2026-11-05",
         "ticker": "THELEELA",
-        "equity": 870676.7,
-        "drawdown_pct": 20.97
+        "equity": 827081.4,
+        "drawdown_pct": 21.68
       },
       {
         "date": "2026-11-11",
         "ticker": "MATRIMONY",
-        "equity": 873047.9,
-        "drawdown_pct": 20.76
+        "equity": 829327.8,
+        "drawdown_pct": 21.47
       },
       {
         "date": "2026-11-16",
         "ticker": "GUFICBIO",
-        "equity": 869784.82,
-        "drawdown_pct": 21.05
+        "equity": 826233.5,
+        "drawdown_pct": 21.76
       },
       {
         "date": "2026-11-17",
         "ticker": "KANCOTEA",
-        "equity": 871245.46,
-        "drawdown_pct": 20.92
+        "equity": 827620.7,
+        "drawdown_pct": 21.63
+      },
+      {
+        "date": "2026-11-17",
+        "ticker": "MANAKSTEEL",
+        "equity": 829130.45,
+        "drawdown_pct": 21.49
       },
       {
         "date": "2026-11-17",
         "ticker": "RPEL",
-        "equity": 872799.86,
-        "drawdown_pct": 20.78
+        "equity": 830607.13,
+        "drawdown_pct": 21.35
       },
       {
         "date": "2026-11-17",
         "ticker": "SANSERA",
-        "equity": 872145.86,
-        "drawdown_pct": 20.84
+        "equity": 829953.13,
+        "drawdown_pct": 21.41
+      },
+      {
+        "date": "2026-11-20",
+        "ticker": "ARIES",
+        "equity": 826870.49,
+        "drawdown_pct": 21.7
+      },
+      {
+        "date": "2026-11-23",
+        "ticker": "AONESTEELS",
+        "equity": 826992.94,
+        "drawdown_pct": 21.69
       },
       {
         "date": "2026-11-25",
         "ticker": "PERMAGN",
-        "equity": 873456.86,
-        "drawdown_pct": 20.72
+        "equity": 828251.5,
+        "drawdown_pct": 21.57
       },
       {
         "date": "2026-11-26",
         "ticker": "MILKYMIST",
-        "equity": 875397.02,
-        "drawdown_pct": 20.54
+        "equity": 830095.34,
+        "drawdown_pct": 21.4
       },
       {
         "date": "2026-11-27",
         "ticker": "RATNAVEER",
-        "equity": 877438.22,
-        "drawdown_pct": 20.36
+        "equity": 832023.14,
+        "drawdown_pct": 21.21
       },
       {
         "date": "2026-12-01",
         "ticker": "SAMBHV",
-        "equity": 877359.79,
-        "drawdown_pct": 20.37
+        "equity": 831948.74,
+        "drawdown_pct": 21.22
       },
       {
         "date": "2026-12-03",
         "ticker": "BAJAJHLDNG",
-        "equity": 874367.14,
-        "drawdown_pct": 20.64
+        "equity": 828956.09,
+        "drawdown_pct": 21.5
       },
       {
         "date": "2026-12-03",
         "ticker": "URBANCO",
-        "equity": 876324.64,
-        "drawdown_pct": 20.46
+        "equity": 830816.09,
+        "drawdown_pct": 21.33
       },
       {
         "date": "2026-12-07",
         "ticker": "BOSCHLTD",
-        "equity": 877414.64,
-        "drawdown_pct": 20.36
+        "equity": 832957.49,
+        "drawdown_pct": 21.13
       },
       {
         "date": "2026-12-07",
         "ticker": "EIMCOELECO",
-        "equity": 875737.84,
-        "drawdown_pct": 20.51
+        "equity": 832982.99,
+        "drawdown_pct": 21.12
       },
       {
         "date": "2026-12-07",
         "ticker": "GAIL",
-        "equity": 879774.88,
-        "drawdown_pct": 20.15
+        "equity": 836808.35,
+        "drawdown_pct": 20.76
+      },
+      {
+        "date": "2026-12-08",
+        "ticker": "FLUOROCHEM",
+        "equity": 839206.79,
+        "drawdown_pct": 20.53
+      },
+      {
+        "date": "2026-12-09",
+        "ticker": "GFLLIMITED",
+        "equity": 841138.89,
+        "drawdown_pct": 20.35
+      },
+      {
+        "date": "2026-12-11",
+        "ticker": "DRREDDY",
+        "equity": 838041.48,
+        "drawdown_pct": 20.64
+      },
+      {
+        "date": "2026-12-14",
+        "ticker": "JYOTICNC",
+        "equity": 837250.28,
+        "drawdown_pct": 20.72
+      },
+      {
+        "date": "2026-12-14",
+        "ticker": "PRIVISCL",
+        "equity": 837667.88,
+        "drawdown_pct": 20.68
       }
     ]
   },
   "comparison": {
-    "mode_a_win_rate": 55.3,
-    "mode_b_win_rate": 56.6,
-    "mode_a_expectancy": -0.01,
-    "mode_b_expectancy": -0.11,
-    "ai_filtering_edge": -0.1,
-    "mode_a_sharpe": -1.43,
-    "mode_b_sharpe": -0.87,
+    "mode_a_win_rate": 55.1,
+    "mode_b_win_rate": 56.0,
+    "mode_a_expectancy": -0.02,
+    "mode_b_expectancy": -0.17,
+    "ai_filtering_edge": -0.15,
+    "mode_a_sharpe": -1.36,
+    "mode_b_sharpe": -1.33,
     "recommendation": "AI filtering shows marginal improvement — review scoring model"
   }
 }
