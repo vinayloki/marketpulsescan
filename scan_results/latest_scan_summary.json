@@ -1,7 +1,7 @@
 {
-  "scan_date": "18 Dec 2026",
-  "scan_timestamp": "2026-12-18_1732",
-  "total_stocks_scanned": 3278,
+  "scan_date": "21 Dec 2026",
+  "scan_timestamp": "2026-12-21_2058",
+  "total_stocks_scanned": 3277,
   "timeframes": [
     "1W",
     "2W",
@@ -12,61 +12,56 @@
   ],
   "market_breadth": {
     "1W": {
-      "advancing": 1176,
-      "declining": 1970,
-      "unchanged": 132,
-      "advance_decline_ratio": 0.6,
-      "avg_return_pct": 25.03,
-      "median_return_pct": -0.64
+      "advancing": 1146,
+      "declining": 2009,
+      "unchanged": 122,
+      "advance_decline_ratio": 0.57,
+      "avg_return_pct": -0.54,
+      "median_return_pct": -0.74
     },
     "2W": {
-      "advancing": 1086,
-      "declining": 2117,
-      "unchanged": 75,
-      "advance_decline_ratio": 0.51,
-      "avg_return_pct": 24.09,
-      "median_return_pct": -1.76
+      "advancing": 1044,
+      "declining": 2164,
+      "unchanged": 69,
+      "advance_decline_ratio": 0.48,
+      "avg_return_pct": -1.35,
+      "median_return_pct": -1.89
     },
     "1M": {
-      "advancing": 1285,
-      "declining": 1943,
-      "unchanged": 50,
-      "advance_decline_ratio": 0.66,
-      "avg_return_pct": 25.47,
-      "median_return_pct": -2.01
+      "advancing": 1255,
+      "declining": 1969,
+      "unchanged": 53,
+      "advance_decline_ratio": 0.64,
+      "avg_return_pct": -0.97,
+      "median_return_pct": -2.02
     },
     "3M": {
-      "advancing": 1133,
-      "declining": 2063,
-      "unchanged": 38,
+      "advancing": 1141,
+      "declining": 2057,
+      "unchanged": 35,
       "advance_decline_ratio": 0.55,
-      "avg_return_pct": 31.81,
-      "median_return_pct": -6.33
+      "avg_return_pct": 3.26,
+      "median_return_pct": -6.34
     },
     "6M": {
-      "advancing": 1146,
-      "declining": 1747,
+      "advancing": 1144,
+      "declining": 1748,
       "unchanged": 21,
-      "advance_decline_ratio": 0.66,
-      "avg_return_pct": 30.92,
-      "median_return_pct": -6.87
+      "advance_decline_ratio": 0.65,
+      "avg_return_pct": 0.75,
+      "median_return_pct": -6.94
     },
     "12M": {
-      "advancing": 1180,
-      "declining": 1622,
+      "advancing": 1167,
+      "declining": 1633,
       "unchanged": 11,
-      "advance_decline_ratio": 0.73,
-      "avg_return_pct": 8.81,
-      "median_return_pct": -6.92
+      "advance_decline_ratio": 0.71,
+      "avg_return_pct": 5.89,
+      "median_return_pct": -6.7
     }
   },
   "top_10_by_timeframe": {
     "1W": [
-      {
-        "ticker": "NV20",
-        "last_close": 12537.95,
-        "1W": 83653.84
-      },
       {
         "ticker": "GRANDOAK",
         "last_close": 53.93,
@@ -111,14 +106,14 @@
         "ticker": "DHRUV",
         "last_close": 21.74,
         "1W": 28.56
+      },
+      {
+        "ticker": "SUYOG",
+        "last_close": 588.35,
+        "1W": 26.65
       }
     ],
     "2W": [
-      {
-        "ticker": "NV20",
-        "last_close": 12537.95,
-        "2W": 83208.64
-      },
       {
         "ticker": "TECILCHEM",
         "last_close": 15.4,
@@ -163,14 +158,14 @@
         "ticker": "BAJAJHCARE",
         "last_close": 477.0,
         "2W": 35.61
+      },
+      {
+        "ticker": "SETL",
+        "last_close": 551.85,
+        "2W": 34.25
       }
     ],
     "1M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12537.95,
-        "1M": 86488.06
-      },
       {
         "ticker": "QUICKHEAL",
         "last_close": 301.6,
@@ -187,14 +182,14 @@
         "1M": 88.18
       },
       {
-        "ticker": "SUNREST",
-        "last_close": 70.0,
-        "1M": 84.21
-      },
-      {
         "ticker": "VCL",
         "last_close": 2.76,
         "1M": 84.0
+      },
+      {
+        "ticker": "WOMANCART",
+        "last_close": 129.65,
+        "1M": 77.85
       },
       {
         "ticker": "GRANDOAK",
@@ -207,22 +202,22 @@
         "1M": 71.68
       },
       {
-        "ticker": "WOMANCART",
-        "last_close": 121.05,
-        "1M": 67.54
+        "ticker": "SUNREST",
+        "last_close": 68.3,
+        "1M": 64.78
       },
       {
         "ticker": "HUBTOWN",
         "last_close": 278.54,
         "1M": 64.54
+      },
+      {
+        "ticker": "EMUDHRA",
+        "last_close": 582.25,
+        "1M": 62.46
       }
     ],
     "3M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12537.95,
-        "3M": 92226.59
-      },
       {
         "ticker": "SRIRAM",
         "last_close": 1603.17,
@@ -251,7 +246,7 @@
       {
         "ticker": "MEGAFLEX",
         "last_close": 240.3,
-        "3M": 149.66
+        "3M": 154.15
       },
       {
         "ticker": "ONELIFECAP",
@@ -267,14 +262,14 @@
         "ticker": "BAFNAPH",
         "last_close": 671.4,
         "3M": 111.66
+      },
+      {
+        "ticker": "RETAIL",
+        "last_close": 36.21,
+        "3M": 104.69
       }
     ],
     "6M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12537.95,
-        "6M": 87823.91
-      },
       {
         "ticker": "MELSTAR",
         "last_close": 322.1,
@@ -319,14 +314,14 @@
         "ticker": "SHALPAINTS",
         "last_close": 150.6,
         "6M": 191.75
+      },
+      {
+        "ticker": "TBZ",
+        "last_close": 539.75,
+        "6M": 186.53
       }
     ],
     "12M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12537.95,
-        "12M": 8052.64
-      },
       {
         "ticker": "MELSTAR",
         "last_close": 322.1,
@@ -348,11 +343,6 @@
         "12M": 492.6
       },
       {
-        "ticker": "PRIZOR",
-        "last_close": 1528.7,
-        "12M": 484.03
-      },
-      {
         "ticker": "STLTECH",
         "last_close": 531.85,
         "12M": 456.1
@@ -363,6 +353,11 @@
         "12M": 419.8
       },
       {
+        "ticker": "PRIZOR",
+        "last_close": 1491.25,
+        "12M": 417.98
+      },
+      {
         "ticker": "DSKULKARNI",
         "last_close": 68.87,
         "12M": 408.27
@@ -371,6 +366,11 @@
         "ticker": "CUPID",
         "last_close": 442.85,
         "12M": 401.7
+      },
+      {
+        "ticker": "VIJIFIN",
+        "last_close": 12.09,
+        "12M": 383.6
       }
     ]
   }
