@@ -1,11 +1,11 @@
 {
-  "generated": "22 Dec 2026",
-  "generated_ts": "2026-12-22_1843",
+  "generated": "23 Dec 2026",
+  "generated_ts": "2026-12-23_1834",
   "engine_version": "2.0",
-  "total_opportunities": 27,
+  "total_opportunities": 36,
   "opportunities": [
     {
-      "ticker": "HITECHCORP",
+      "ticker": "SAICAPI",
       "rank": 1,
       "score": 60,
       "signals": [
@@ -14,579 +14,10 @@
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "high_52w": 425.0,
-        "pct_from_52w_high": 1.13,
-        "volume_ratio": 12.76,
-        "price": 420.2,
-        "pct_change_1d": 0.97,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Hitech Corporation Ltd",
-        "sector": "Others",
-        "ind": "Packaging",
-        "mcap_cr": 240.4,
-        "pe": 26.9,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "AJAXENGG",
-      "rank": 2,
-      "score": 47,
-      "signals": [
-        "52W_BREAKOUT",
-        "HIGH_VOLUME",
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "high_52w": 718.0,
-        "pct_from_52w_high": 0.1,
-        "volume_ratio": 4.08,
-        "price": 717.25,
-        "pct_change_1d": 10.0,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "AJAX Engineering Ltd",
-        "sector": "Others",
-        "ind": "Construction & Engineering",
-        "mcap_cr": 5995.5,
-        "pe": 23.1,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "GROWWHOSPI",
-      "rank": 3,
-      "score": 46,
-      "signals": [
-        "52W_BREAKOUT",
-        "HIGH_VOLUME",
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "high_52w": 55.77,
-        "pct_from_52w_high": 1.47,
-        "volume_ratio": 3.78,
-        "price": 54.95,
-        "pct_change_1d": 0.4,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Groww BSE Hospitals ETF",
-        "sector": "Others",
-        "ind": "Equity",
-        "mcap_cr": null,
-        "pe": null,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "MASTER",
-      "rank": 4,
-      "score": 43,
-      "signals": [
-        "52W_BREAKOUT",
-        "HIGH_VOLUME",
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "high_52w": 541.2,
+        "high_52w": 197.28,
         "pct_from_52w_high": 0.0,
-        "volume_ratio": 3.42,
-        "price": 541.2,
-        "pct_change_1d": 10.0,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Master Components Ltd",
-        "sector": "Others",
-        "ind": "Plastic Products",
-        "mcap_cr": 129.2,
-        "pe": 19.9,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "MAHESHWARI",
-      "rank": 5,
-      "score": 41,
-      "signals": [
-        "52W_BREAKOUT",
-        "HIGH_VOLUME",
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "high_52w": 79.65,
-        "pct_from_52w_high": 1.23,
-        "volume_ratio": 3.14,
-        "price": 78.67,
-        "pct_change_1d": 3.59,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Maheshwari Logistics Ltd",
-        "sector": "Infrastructure",
-        "ind": "Logistics",
-        "mcap_cr": 149.0,
-        "pe": 8.1,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "UNIVPHOTO",
-      "rank": 6,
-      "score": 41,
-      "signals": [
-        "52W_BREAKOUT",
-        "HIGH_VOLUME",
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "high_52w": 652.0,
-        "pct_from_52w_high": 0.18,
-        "volume_ratio": 3.01,
-        "price": 650.8,
-        "pct_change_1d": 3.3,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Universus Photo Imagings Ltd",
-        "sector": "Others",
-        "ind": "Health Care Equipment & Supplies",
-        "mcap_cr": 536.9,
-        "pe": 6.2,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "LTTS",
-      "rank": 7,
-      "score": 35,
-      "signals": [
-        "52W_BREAKOUT",
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "high_52w": 4739.4,
-        "pct_from_52w_high": 0.62,
-        "volume_ratio": 2.57,
-        "price": 4709.8,
-        "pct_change_1d": 4.46,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "L&T Technology Services Ltd",
-        "sector": "Others",
-        "ind": "Software Services",
-        "mcap_cr": 38439.6,
-        "pe": 30.0,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "LAURUSLABS",
-      "rank": 8,
-      "score": 30,
-      "signals": [
-        "52W_BREAKOUT"
-      ],
-      "indicators": {
-        "high_52w": 2860.0,
-        "pct_from_52w_high": 0.0,
-        "volume_ratio": 2.47,
-        "price": 2860.0
-      },
-      "fundamental": {
-        "name": "Laurus Labs Ltd",
-        "sector": "Others",
-        "ind": "Pharmaceuticals",
-        "mcap_cr": 59435.5,
-        "pe": 66.9,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "ELIQUID",
-      "rank": 9,
-      "score": 27,
-      "signals": [
-        "52W_BREAKOUT"
-      ],
-      "indicators": {
-        "high_52w": 1065.85,
-        "pct_from_52w_high": 0.23,
-        "volume_ratio": 1.85,
-        "price": 1063.38
-      },
-      "fundamental": {
-        "name": "Edelweiss Nifty 1D Rate Liquid ETF - Growth",
-        "sector": "Others",
-        "ind": "Debt",
-        "mcap_cr": 15.4,
-        "pe": null,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "SEDEMAC",
-      "rank": 10,
-      "score": 25,
-      "signals": [
-        "52W_BREAKOUT"
-      ],
-      "indicators": {
-        "high_52w": 3803.0,
-        "pct_from_52w_high": 0.34,
-        "volume_ratio": 1.5,
-        "price": 3790.0
-      },
-      "fundamental": {
-        "name": "SEDEMAC Mechatronics Ltd",
-        "sector": "Others",
-        "ind": "Auto Parts",
-        "mcap_cr": 8130.1,
-        "pe": 172.8,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "SHREEKARNI",
-      "rank": 11,
-      "score": 25,
-      "signals": [
-        "52W_BREAKOUT"
-      ],
-      "indicators": {
-        "high_52w": 558.0,
-        "pct_from_52w_high": 0.36,
-        "volume_ratio": 1.57,
-        "price": 556.0
-      },
-      "fundamental": {
-        "name": "Shree Karni Fabcom Ltd",
-        "sector": "Others",
-        "ind": "Textiles",
-        "mcap_cr": 321.0,
-        "pe": 21.2,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "AMAGI",
-      "rank": 12,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 6.78,
-        "price": 578.3,
-        "pct_change_1d": 5.73,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Amagi Media Labs Ltd",
-        "sector": "Others",
-        "ind": "Online Services",
-        "mcap_cr": 8861.2,
-        "pe": -128.9,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "ATL",
-      "rank": 13,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 7.91,
-        "price": 24.78,
-        "pct_change_1d": 6.86,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Allcargo Terminals Ltd",
-        "sector": "Infrastructure",
-        "ind": "Logistics",
-        "mcap_cr": 672.6,
-        "pe": 22.1,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "BHARATCOAL",
-      "rank": 14,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 11.23,
-        "price": 29.43,
-        "pct_change_1d": 4.21,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Bharat Coking Coal Ltd",
-        "sector": "Others",
-        "ind": "Mining - Coal",
-        "mcap_cr": 15531.1,
-        "pe": 121.1,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "CHAVDA",
-      "rank": 15,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 8.38,
-        "price": 50.25,
-        "pct_change_1d": 0.5,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Chavda Infra Ltd",
-        "sector": "Others",
-        "ind": "Construction & Engineering",
-        "mcap_cr": 338.6,
-        "pe": 16.0,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "DEEP",
-      "rank": 16,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 15.26,
-        "price": 44.21,
-        "pct_change_1d": 1.77,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Deep Polymers Ltd",
-        "sector": "Others",
-        "ind": "Specialty Chemicals",
-        "mcap_cr": 97.2,
-        "pe": 18.7,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "GODREJAGRO",
-      "rank": 17,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 9.27,
-        "price": 599.75,
-        "pct_change_1d": 5.2,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Godrej Agrovet Ltd",
-        "sector": "Others",
-        "ind": "Agro Products",
-        "mcap_cr": 11468.6,
-        "pe": 24.3,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "HARSHA",
-      "rank": 18,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 18.39,
-        "price": 491.3,
-        "pct_change_1d": 9.48,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Harsha Engineers International Ltd",
-        "sector": "Others",
-        "ind": "Industrial Machinery",
-        "mcap_cr": 3520.7,
-        "pe": 39.4,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "JSWHL",
-      "rank": 19,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 10.66,
-        "price": 14743.0,
-        "pct_change_1d": 16.8,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "JSW Holdings Ltd",
-        "sector": "Others",
-        "ind": "Asset Management",
-        "mcap_cr": 13754.3,
-        "pe": 70.2,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "KROSS",
-      "rank": 20,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 12.76,
-        "price": 263.1,
-        "pct_change_1d": 9.01,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Kross Ltd",
-        "sector": "Others",
-        "ind": "Auto Parts",
-        "mcap_cr": 1195.8,
-        "pe": 24.9,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "LAXMIINDIA",
-      "rank": 21,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 14.39,
-        "price": 93.76,
-        "pct_change_1d": 6.47,
-        "above_sma10": true
-      },
-      "fundamental": {
-        "name": "Laxmi India Finance Ltd",
-        "sector": "Others",
-        "ind": "Specialized Finance",
-        "mcap_cr": 586.6,
-        "pe": 16.3,
-        "eps": null,
-        "52h": null,
-        "52l": null,
-        "bv": null,
-        "dy": null
-      }
-    },
-    {
-      "ticker": "SAICAPI",
-      "rank": 22,
-      "score": 25,
-      "signals": [
-        "VOLUME_SPIKE"
-      ],
-      "indicators": {
-        "volume_ratio": 10.86,
-        "price": 164.4,
+        "volume_ratio": 14.65,
+        "price": 197.28,
         "pct_change_1d": 20.0,
         "above_sma10": true
       },
@@ -604,24 +35,591 @@
       }
     },
     {
-      "ticker": "SCI",
+      "ticker": "BOSCHLTD",
+      "rank": 2,
+      "score": 47,
+      "signals": [
+        "52W_BREAKOUT",
+        "HIGH_VOLUME",
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "high_52w": 3275.0,
+        "pct_from_52w_high": 0.15,
+        "volume_ratio": 4.05,
+        "price": 3270.0,
+        "pct_change_1d": 19.48,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Bosch Ltd",
+        "sector": "Others",
+        "ind": "Auto Parts",
+        "mcap_cr": 106162.4,
+        "pe": 52.7,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "AJAXENGG",
+      "rank": 3,
+      "score": 46,
+      "signals": [
+        "52W_BREAKOUT",
+        "HIGH_VOLUME",
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "high_52w": 754.4,
+        "pct_from_52w_high": 0.73,
+        "volume_ratio": 3.82,
+        "price": 748.9,
+        "pct_change_1d": 4.41,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "AJAX Engineering Ltd",
+        "sector": "Others",
+        "ind": "Construction & Engineering",
+        "mcap_cr": 5995.5,
+        "pe": 23.1,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "AEGISVOPAK",
+      "rank": 4,
+      "score": 43,
+      "signals": [
+        "52W_BREAKOUT",
+        "HIGH_VOLUME",
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "high_52w": 325.95,
+        "pct_from_52w_high": 1.83,
+        "volume_ratio": 3.33,
+        "price": 320.0,
+        "pct_change_1d": 2.93,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Aegis Vopak Terminals Ltd",
+        "sector": "Others",
+        "ind": "Oil & Gas - Storage & Transportation",
+        "mcap_cr": 21009.7,
+        "pe": 165.1,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "AEGISLOG",
+      "rank": 5,
+      "score": 38,
+      "signals": [
+        "52W_BREAKOUT",
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "high_52w": 1580.0,
+        "pct_from_52w_high": 0.37,
+        "volume_ratio": 2.5,
+        "price": 1574.1,
+        "pct_change_1d": 6.22,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Aegis Logistics Ltd",
+        "sector": "Others",
+        "ind": "Oil & Gas - Storage & Transportation",
+        "mcap_cr": 24603.3,
+        "pe": 37.1,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "GROWWHOSPI",
+      "rank": 6,
+      "score": 37,
+      "signals": [
+        "52W_BREAKOUT",
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "high_52w": 56.05,
+        "pct_from_52w_high": 1.89,
+        "volume_ratio": 2.77,
+        "price": 54.99,
+        "pct_change_1d": 0.07,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Groww BSE Hospitals ETF",
+        "sector": "Others",
+        "ind": "Equity",
+        "mcap_cr": null,
+        "pe": null,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "TCPLPACK",
+      "rank": 7,
+      "score": 35,
+      "signals": [
+        "52W_BREAKOUT",
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "high_52w": 4735.1,
+        "pct_from_52w_high": 1.02,
+        "volume_ratio": 2.64,
+        "price": 4686.8,
+        "pct_change_1d": 6.12,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "TCPL Packaging Ltd",
+        "sector": "Others",
+        "ind": "Packaging",
+        "mcap_cr": 2411.8,
+        "pe": 16.9,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "POLYMED",
+      "rank": 8,
+      "score": 28,
+      "signals": [
+        "52W_BREAKOUT"
+      ],
+      "indicators": {
+        "high_52w": 2010.4,
+        "pct_from_52w_high": 0.45,
+        "volume_ratio": 1.95,
+        "price": 2001.3
+      },
+      "fundamental": {
+        "name": "Poly Medicure Ltd",
+        "sector": "Others",
+        "ind": "Health Care Equipment & Supplies",
+        "mcap_cr": 15326.6,
+        "pe": 45.3,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "UNIVPHOTO",
+      "rank": 9,
+      "score": 28,
+      "signals": [
+        "52W_BREAKOUT"
+      ],
+      "indicators": {
+        "high_52w": 663.2,
+        "pct_from_52w_high": 0.0,
+        "volume_ratio": 2.09,
+        "price": 663.2
+      },
+      "fundamental": {
+        "name": "Universus Photo Imagings Ltd",
+        "sector": "Others",
+        "ind": "Health Care Equipment & Supplies",
+        "mcap_cr": 536.9,
+        "pe": 6.2,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "LIQUIDSHRI",
+      "rank": 10,
+      "score": 27,
+      "signals": [
+        "52W_BREAKOUT"
+      ],
+      "indicators": {
+        "high_52w": 1136.87,
+        "pct_from_52w_high": 0.0,
+        "volume_ratio": 1.9,
+        "price": 1136.86
+      },
+      "fundamental": {
+        "name": "Shriram Nifty 1D Rate Liquid ETF",
+        "sector": "Others",
+        "ind": "Debt",
+        "mcap_cr": 20.4,
+        "pe": null,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "LUMAXTECH",
+      "rank": 11,
+      "score": 25,
+      "signals": [
+        "52W_BREAKOUT"
+      ],
+      "indicators": {
+        "high_52w": 2598.0,
+        "pct_from_52w_high": 0.67,
+        "volume_ratio": 2.29,
+        "price": 2580.5
+      },
+      "fundamental": {
+        "name": "Lumax AutoTechnologies Ltd",
+        "sector": "Others",
+        "ind": "Auto Parts",
+        "mcap_cr": 11051.1,
+        "pe": 62.2,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "APOORVA",
+      "rank": 12,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 7.1,
+        "price": 29.0,
+        "pct_change_1d": 4.32,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Apoorva Leasing Finance and Investment Company Ltd",
+        "sector": "Others",
+        "ind": "Specialized Finance",
+        "mcap_cr": 73.7,
+        "pe": 184.2,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "ATULAUTO",
+      "rank": 13,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 18.43,
+        "price": 408.0,
+        "pct_change_1d": 16.49,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Atul Auto Ltd",
+        "sector": "Others",
+        "ind": "Three Wheelers",
+        "mcap_cr": 1355.1,
+        "pe": 62.6,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "BBL",
+      "rank": 14,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 9.85,
+        "price": 2584.0,
+        "pct_change_1d": 4.58,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Bharat Bijlee Ltd",
+        "sector": "Others",
+        "ind": "Heavy Electrical Equipments",
+        "mcap_cr": 3500.4,
+        "pe": 26.2,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "BHARATRAS",
+      "rank": 15,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 13.1,
+        "price": 887.5,
+        "pct_change_1d": 8.8,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Bharat Rasayan Ltd",
+        "sector": "Others",
+        "ind": "Fertilizers & Agro Chemicals",
+        "mcap_cr": 2301.5,
+        "pe": 16.3,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "CLEDUCATE",
+      "rank": 16,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 7.22,
+        "price": 45.39,
+        "pct_change_1d": 19.98,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "CL Educate Ltd",
+        "sector": "Others",
+        "ind": "Education Services",
+        "mcap_cr": 252.3,
+        "pe": -27.0,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "CONTI",
+      "rank": 17,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 7.78,
+        "price": 10.65,
+        "pct_change_1d": 9.79,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Continental Seeds and Chemicals Ltd",
+        "sector": "Others",
+        "ind": "Seeds",
+        "mcap_cr": 17.8,
+        "pe": 9.8,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "CYIENTDLM",
+      "rank": 18,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 8.82,
+        "price": 962.75,
+        "pct_change_1d": 9.93,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Cyient DLM Ltd",
+        "sector": "Others",
+        "ind": "Industrial Machinery",
+        "mcap_cr": 3119.8,
+        "pe": 42.6,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "HARSHA",
+      "rank": 19,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 8.12,
+        "price": 501.4,
+        "pct_change_1d": 2.06,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Harsha Engineers International Ltd",
+        "sector": "Others",
+        "ind": "Industrial Machinery",
+        "mcap_cr": 3520.7,
+        "pe": 39.4,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "HBPOR",
+      "rank": 20,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 6.64,
+        "price": 57.33,
+        "pct_change_1d": 2.67,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "HB Portfolio Ltd",
+        "sector": "Others",
+        "ind": "Diversified Financials",
+        "mcap_cr": 67.8,
+        "pe": -968.3,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "IGARASHI",
+      "rank": 21,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 16.92,
+        "price": 354.2,
+        "pct_change_1d": 10.05,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Igarashi Motors India Ltd",
+        "sector": "Others",
+        "ind": "Auto Parts",
+        "mcap_cr": 1219.0,
+        "pe": 50.5,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "IMAGICAA",
+      "rank": 22,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 8.26,
+        "price": 38.78,
+        "pct_change_1d": 10.8,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Imagicaaworld Entertainment Ltd",
+        "sector": "Others",
+        "ind": "Theme Parks & Gaming",
+        "mcap_cr": 2573.5,
+        "pe": 33.4,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "INDBANK",
       "rank": 23,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 14.41,
-        "price": 232.86,
-        "pct_change_1d": 12.87,
+        "volume_ratio": 12.68,
+        "price": 26.92,
+        "pct_change_1d": 11.56,
         "above_sma10": true
       },
       "fundamental": {
-        "name": "Shipping Corporation of India Ltd",
-        "sector": "Infrastructure",
-        "ind": "Logistics",
-        "mcap_cr": 14182.6,
-        "pe": 16.8,
+        "name": "Indbank Merchant Banking Services Ltd",
+        "sector": "Others",
+        "ind": "Investment Banking & Brokerage",
+        "mcap_cr": 151.8,
+        "pe": 21.3,
         "eps": null,
         "52h": null,
         "52l": null,
@@ -630,24 +628,24 @@
       }
     },
     {
-      "ticker": "SECMARK",
+      "ticker": "IPL",
       "rank": 24,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 11.32,
-        "price": 158.0,
-        "pct_change_1d": 7.72,
+        "volume_ratio": 6.52,
+        "price": 113.73,
+        "pct_change_1d": 6.17,
         "above_sma10": true
       },
       "fundamental": {
-        "name": "SecMark Consultancy Ltd",
+        "name": "India Pesticides Ltd",
         "sector": "Others",
-        "ind": "IT Services & Consulting",
-        "mcap_cr": 128.5,
-        "pe": 29.9,
+        "ind": "Fertilizers & Agro Chemicals",
+        "mcap_cr": 1729.8,
+        "pe": 21.0,
         "eps": null,
         "52h": null,
         "52l": null,
@@ -656,24 +654,24 @@
       }
     },
     {
-      "ticker": "SKIL",
+      "ticker": "IREDA",
       "rank": 25,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 13.97,
-        "price": 0.91,
-        "pct_change_1d": 4.6,
+        "volume_ratio": 8.49,
+        "price": 116.74,
+        "pct_change_1d": 6.34,
         "above_sma10": true
       },
       "fundamental": {
-        "name": "Skil Infrastructure Ltd",
+        "name": "Indian Renewable Energy Development Agency Ltd",
         "sector": "Others",
-        "ind": "Construction & Engineering",
-        "mcap_cr": 19.2,
-        "pe": 2.2,
+        "ind": "Specialized Finance",
+        "mcap_cr": 37952.7,
+        "pe": 22.3,
         "eps": null,
         "52h": null,
         "52l": null,
@@ -682,42 +680,250 @@
       }
     },
     {
-      "ticker": "TONBO",
+      "ticker": "JBMA",
       "rank": 26,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 8.09,
-        "price": 1727.4,
-        "pct_change_1d": 6.81,
+        "volume_ratio": 15.57,
+        "price": 492.45,
+        "pct_change_1d": 19.99,
         "above_sma10": true
       },
       "fundamental": {
-        "name": "TONBO IMAGING INDIA LTD",
+        "name": "JBM Auto Ltd",
         "sector": "Others",
-        "ind": "Aerospace & Defense",
-        "mcap_cr": 10870.4,
-        "pe": 169.7,
-        "eps": 11.18,
-        "52h": 2047.0,
-        "52l": 1013.7,
-        "bv": 101.81,
+        "ind": "Auto Parts",
+        "mcap_cr": 14902.7,
+        "pe": 73.8,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
         "dy": null
       }
     },
     {
-      "ticker": "WTICAB",
+      "ticker": "JINDRILL",
       "rank": 27,
       "score": 25,
       "signals": [
         "VOLUME_SPIKE"
       ],
       "indicators": {
-        "volume_ratio": 6.32,
-        "price": 126.0,
-        "pct_change_1d": 20.0,
+        "volume_ratio": 12.81,
+        "price": 524.75,
+        "pct_change_1d": 8.5,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Jindal Drilling and Industries Ltd",
+        "sector": "Others",
+        "ind": "Oil & Gas - Equipment & Services",
+        "mcap_cr": 1563.0,
+        "pe": 7.2,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "KHANDSE",
+      "rank": 28,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 12.98,
+        "price": 16.19,
+        "pct_change_1d": 2.34,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Khandwala Securities Ltd",
+        "sector": "Others",
+        "ind": "Investment Banking & Brokerage",
+        "mcap_cr": 26.2,
+        "pe": -32.8,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "LINCOLN",
+      "rank": 29,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 6.28,
+        "price": 619.3,
+        "pct_change_1d": 6.58,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Lincoln Pharmaceuticals Ltd",
+        "sector": "Others",
+        "ind": "Pharmaceuticals",
+        "mcap_cr": 1293.5,
+        "pe": 15.7,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "OLECTRA",
+      "rank": 30,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 14.5,
+        "price": 1029.4,
+        "pct_change_1d": 14.8,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Olectra Greentech Ltd",
+        "sector": "Others",
+        "ind": "Electrical Components & Equipments",
+        "mcap_cr": 10224.0,
+        "pe": 73.6,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "RIR",
+      "rank": 31,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 15.59,
+        "price": 131.66,
+        "pct_change_1d": 14.55,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "RIR Power Electronics Ltd",
+        "sector": "Others",
+        "ind": "Electronic Equipments",
+        "mcap_cr": 1357.5,
+        "pe": 178.2,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "RPEL",
+      "rank": 32,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 10.16,
+        "price": 1999.6,
+        "pct_change_1d": 15.17,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Raghav Productivity Enhancers Ltd",
+        "sector": "Others",
+        "ind": "Commodity Chemicals",
+        "mcap_cr": 3223.3,
+        "pe": 58.8,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "SIGNORIA",
+      "rank": 33,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 6.67,
+        "price": 120.0,
+        "pct_change_1d": 2.04,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "Signoria Creation Ltd",
+        "sector": "Others",
+        "ind": "Apparel & Accessories",
+        "mcap_cr": 30.6,
+        "pe": 10.2,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "TVSELECT",
+      "rank": 34,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 15.87,
+        "price": 383.2,
+        "pct_change_1d": 11.15,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "TVS Electronics Ltd",
+        "sector": "Others",
+        "ind": "Technology Hardware",
+        "mcap_cr": 861.1,
+        "pe": -227.2,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "WTICAB",
+      "rank": 35,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 9.85,
+        "price": 127.25,
+        "pct_change_1d": 0.99,
         "above_sma10": true
       },
       "fundamental": {
@@ -726,6 +932,32 @@
         "ind": "Tour & Travel Services",
         "mcap_cr": 274.0,
         "pe": 11.7,
+        "eps": null,
+        "52h": null,
+        "52l": null,
+        "bv": null,
+        "dy": null
+      }
+    },
+    {
+      "ticker": "ZIMLAB",
+      "rank": 36,
+      "score": 25,
+      "signals": [
+        "VOLUME_SPIKE"
+      ],
+      "indicators": {
+        "volume_ratio": 13.34,
+        "price": 155.48,
+        "pct_change_1d": 1.15,
+        "above_sma10": true
+      },
+      "fundamental": {
+        "name": "ZIM Laboratories Ltd",
+        "sector": "Others",
+        "ind": "Pharmaceuticals",
+        "mcap_cr": 470.9,
+        "pe": 38.7,
         "eps": null,
         "52h": null,
         "52l": null,
