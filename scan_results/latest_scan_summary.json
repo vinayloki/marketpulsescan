@@ -1,7 +1,7 @@
 {
-  "scan_date": "24 Dec 2026",
-  "scan_timestamp": "2026-12-24_1822",
-  "total_stocks_scanned": 3260,
+  "scan_date": "25 Dec 2026",
+  "scan_timestamp": "2026-12-25_1831",
+  "total_stocks_scanned": 3278,
   "timeframes": [
     "1W",
     "2W",
@@ -12,61 +12,56 @@
   ],
   "market_breadth": {
     "1W": {
-      "advancing": 973,
-      "declining": 2143,
-      "unchanged": 144,
+      "advancing": 978,
+      "declining": 2171,
+      "unchanged": 129,
       "advance_decline_ratio": 0.45,
-      "avg_return_pct": 24.57,
-      "median_return_pct": -1.01
+      "avg_return_pct": -1.18,
+      "median_return_pct": -1.04
     },
     "2W": {
-      "advancing": 824,
-      "declining": 2351,
-      "unchanged": 85,
+      "advancing": 825,
+      "declining": 2371,
+      "unchanged": 82,
       "advance_decline_ratio": 0.35,
-      "avg_return_pct": 22.81,
-      "median_return_pct": -2.35
+      "avg_return_pct": -2.48,
+      "median_return_pct": -2.38
     },
     "1M": {
-      "advancing": 1127,
-      "declining": 2081,
-      "unchanged": 52,
+      "advancing": 1133,
+      "declining": 2092,
+      "unchanged": 53,
       "advance_decline_ratio": 0.54,
-      "avg_return_pct": 24.1,
+      "avg_return_pct": -1.82,
       "median_return_pct": -2.44
     },
     "3M": {
-      "advancing": 990,
-      "declining": 2213,
-      "unchanged": 33,
-      "advance_decline_ratio": 0.45,
-      "avg_return_pct": 29.07,
+      "advancing": 986,
+      "declining": 2217,
+      "unchanged": 35,
+      "advance_decline_ratio": 0.44,
+      "avg_return_pct": 0.64,
       "median_return_pct": -8.02
     },
     "6M": {
-      "advancing": 1058,
-      "declining": 1833,
-      "unchanged": 20,
-      "advance_decline_ratio": 0.58,
-      "avg_return_pct": 27.88,
-      "median_return_pct": -9.08
+      "advancing": 1052,
+      "declining": 1839,
+      "unchanged": 21,
+      "advance_decline_ratio": 0.57,
+      "avg_return_pct": -2.25,
+      "median_return_pct": -9.12
     },
     "12M": {
-      "advancing": 1032,
-      "declining": 1771,
+      "advancing": 1027,
+      "declining": 1777,
       "unchanged": 11,
       "advance_decline_ratio": 0.58,
-      "avg_return_pct": 4.17,
-      "median_return_pct": -10.59
+      "avg_return_pct": 1.34,
+      "median_return_pct": -10.62
     }
   },
   "top_10_by_timeframe": {
     "1W": [
-      {
-        "ticker": "NV20",
-        "last_close": 12341.9,
-        "1W": 83801.43
-      },
       {
         "ticker": "SAICAPI",
         "last_close": 217.0,
@@ -111,14 +106,14 @@
         "ticker": "BBL",
         "last_close": 2815.0,
         "1W": 17.48
+      },
+      {
+        "ticker": "SJVN",
+        "last_close": 62.2,
+        "1W": 16.94
       }
     ],
     "2W": [
-      {
-        "ticker": "NV20",
-        "last_close": 12341.9,
-        "2W": 82344.22
-      },
       {
         "ticker": "GRANDOAK",
         "last_close": 71.93,
@@ -141,8 +136,18 @@
       },
       {
         "ticker": "POLYSIL",
-        "last_close": 32.35,
-        "2W": 39.74
+        "last_close": 33.95,
+        "2W": 46.65
+      },
+      {
+        "ticker": "GSTL",
+        "last_close": 13.2,
+        "2W": 34.01
+      },
+      {
+        "ticker": "SMT",
+        "last_close": 653.7,
+        "2W": 31.86
       },
       {
         "ticker": "WALPAR",
@@ -155,22 +160,12 @@
         "2W": 29.37
       },
       {
-        "ticker": "GSTL",
-        "last_close": 12.6,
-        "2W": 27.92
-      },
-      {
         "ticker": "SETL",
         "last_close": 559.55,
         "2W": 27.84
       }
     ],
     "1M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12341.9,
-        "1M": 84433.56
-      },
       {
         "ticker": "GRANDOAK",
         "last_close": 71.93,
@@ -198,8 +193,8 @@
       },
       {
         "ticker": "WOMANCART",
-        "last_close": 125.1,
-        "1M": 62.47
+        "last_close": 124.0,
+        "1M": 61.04
       },
       {
         "ticker": "EMUDHRA",
@@ -215,14 +210,14 @@
         "ticker": "EASTSILK",
         "last_close": 119.13,
         "1M": 55.54
+      },
+      {
+        "ticker": "QUINTEGRA",
+        "last_close": 6.43,
+        "1M": 51.29
       }
     ],
     "3M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12341.9,
-        "3M": 91797.99
-      },
       {
         "ticker": "SRIRAM",
         "last_close": 1603.17,
@@ -267,14 +262,14 @@
         "ticker": "NINSYS",
         "last_close": 1413.2,
         "3M": 98.19
+      },
+      {
+        "ticker": "NELCAST",
+        "last_close": 205.86,
+        "3M": 89.05
       }
     ],
     "6M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12341.9,
-        "6M": 87431.21
-      },
       {
         "ticker": "MELSTAR",
         "last_close": 272.65,
@@ -319,14 +314,14 @@
         "ticker": "CUBEXTUB",
         "last_close": 224.68,
         "6M": 165.52
+      },
+      {
+        "ticker": "VCL",
+        "last_close": 3.03,
+        "6M": 152.5
       }
     ],
     "12M": [
-      {
-        "ticker": "NV20",
-        "last_close": 12341.9,
-        "12M": 7846.11
-      },
       {
         "ticker": "MELSTAR",
         "last_close": 272.65,
@@ -343,6 +338,11 @@
         "12M": 532.74
       },
       {
+        "ticker": "PRIZOR",
+        "last_close": 1539.55,
+        "12M": 461.16
+      },
+      {
         "ticker": "STLTECH",
         "last_close": 577.2,
         "12M": 457.04
@@ -351,11 +351,6 @@
         "ticker": "DSKULKARNI",
         "last_close": 74.53,
         "12M": 450.04
-      },
-      {
-        "ticker": "PRIZOR",
-        "last_close": 1495.1,
-        "12M": 428.02
       },
       {
         "ticker": "MBECL",
@@ -371,6 +366,11 @@
         "ticker": "ROLLT",
         "last_close": 5.87,
         "12M": 365.87
+      },
+      {
+        "ticker": "VIJIFIN",
+        "last_close": 11.17,
+        "12M": 345.02
       }
     ]
   }
