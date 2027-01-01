@@ -1,24 +1,24 @@
 {
-  "generated": "31 Dec 2026 18:56",
-  "regime": "Sideways",
-  "size_multiplier": 0.5,
-  "nifty_close": 25078.65,
-  "ema_200": 24509.21,
-  "pct_vs_ema200": 2.32,
-  "last_date": "2026-12-30",
+  "generated": "01 Jan 2027 19:27",
+  "regime": "Bull",
+  "size_multiplier": 1.0,
+  "nifty_close": 25309.9,
+  "ema_200": 24517.18,
+  "pct_vs_ema200": 3.23,
+  "last_date": "2026-12-31",
   "regime_breakdown_52w": {
     "Bull": {
-      "days": 35,
-      "pct_of_year": 13.9
+      "days": 36,
+      "pct_of_year": 14.3
     },
     "Sideways": {
-      "days": 93,
-      "pct_of_year": 36.9
+      "days": 92,
+      "pct_of_year": 36.5
     },
     "Bear": {
       "days": 124,
       "pct_of_year": 49.2
     }
   },
-  "interpretation": "NIFTY near EMA200 — be selective, only high-score setups"
+  "interpretation": "NIFTY above EMA200 — favor breakout/momentum strategies"
 }
